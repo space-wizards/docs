@@ -393,6 +393,7 @@ Maintainer Meetings
 ==============
 
 ----------------------
+- [2026-11-21](en/maintainer-meetings/maintainer-meeting-2026-11-21.md)
 - [2026-10-24](en/maintainer-meetings/maintainer-meeting-2026-10-24.md)
 - [2026-09-26](en/maintainer-meetings/maintainer-meeting-2026-09-26.md)
 - [2026-08-22](en/maintainer-meetings/maintainer-meeting-2026-08-22.md)
