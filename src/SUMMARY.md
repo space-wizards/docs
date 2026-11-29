@@ -101,6 +101,7 @@ Robust Toolbox
   - [Shaders](en/robust-toolbox/rendering/shaders.md)
   - [Sprites and Icons](en/robust-toolbox/rendering/sprites-and-icons.md)
 - [Serialization](en/robust-toolbox/serialization.md)
+- [Partial Prototypes](en/robust-toolbox/partial-prototypes.md)
 - [Sandboxing](en/robust-toolbox/sandboxing.md)
 - [Content Manifests](en/robust-toolbox/content-manifests.md)
 - [User Data Directory](en/robust-toolbox/user-data-directory.md)
@@ -395,7 +396,17 @@ Maintainer Meetings
 ==============
 
 ----------------------
-
+- [2026-10-24](en/maintainer-meetings/maintainer-meeting-2026-10-24.md)
+- [2026-09-26](en/maintainer-meetings/maintainer-meeting-2026-09-26.md)
+- [2026-08-22](en/maintainer-meetings/maintainer-meeting-2026-08-22.md)
+- [2026-07-25](en/maintainer-meetings/maintainer-meeting-2026-07-25.md)
+- [2026-06-27](en/maintainer-meetings/maintainer-meeting-2026-06-27.md)
+- [2026-05-23](en/maintainer-meetings/maintainer-meeting-2026-05-23.md)
+- [2026-04-25](en/maintainer-meetings/maintainer-meeting-2026-04-25.md)
+- [2026-04-11](en/maintainer-meetings/maintainer-meeting-2026-04-11.md)
+- [2026-03-28](en/maintainer-meetings/maintainer-meeting-2026-03-28.md)
+- [2026-03-14](en/maintainer-meetings/maintainer-meeting-2026-03-14.md)
+- [2026-02-28](en/maintainer-meetings/maintainer-meeting-2026-02-28.md)
 - [2026-01-31](en/maintainer-meetings/maintainer-meeting-2026-01-31.md)
 - [2026-01-17](en/maintainer-meetings/maintainer-meeting-2026-01-17.md)
 - [2026-01-03](en/maintainer-meetings/maintainer-meeting-2026-01-03.md)
