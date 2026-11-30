@@ -44,7 +44,8 @@ Consider addressing:
 Example:
 
 ``` admonish tips "Cargo Example"
-3. Traversal and transport across the station
+1. Traversal and transport across the station
+
 A Cargo Technician should be encouraged to traverse the station to complete their work duties. Doing so pushes them into encounters with other crew members across the station, exposing them to any events that are taking place. Such movement makes the station seem more alive and active overall, and it also becomes an incentive for other roles to do their jobs; intact hallways and safe environments make the delivery of resources easier, allowing other roles to get things via the Cargo department faster. This also works in favor of other roles interacting with Cargo, as they may be made to travel to the Cargo department for its services.
 
 > Do: Encourage players to deliver items to and from Cargo manually. Variation in item sizes makes for different traversal challenges and opportunities. 
@@ -52,7 +53,7 @@ A Cargo Technician should be encouraged to traverse the station to complete thei
 > Do not: Cargo Technicians get fool-proof automated delivery systems, allowing them to get resources to another role's department without any traversal involved.
 ```
 
-``` admonish "Proposal Document"
+``` admonish info "Proposal Document"
 Ideally, you will try to stay true to these design pillars throughout the feature's development. If you find one does not work out, do not be afraid to change it!
 ```
 
@@ -60,7 +61,7 @@ Ideally, you will try to stay true to these design pillars throughout the featur
 
 Give a description of what game mechanics you would like to add or change. This should be a general overview, with enough details on critical design points that someone can directly implement a playtest from this design document. Exact numbers for game balance however are not desired, as these will be adjusted later either during development or after it has been implemented, but mention *what* will have to be balanced and what needs to be considered when doing so.
 
-``` admonish "Implementation & Reference Document"
+``` admonish info "Implementation & Reference Document"
 This section should be expanded upon as your proposal envolves into being an Implementation and Reference Document. 
 ```
 
@@ -76,7 +77,7 @@ Consider addressing:
 - How unique are the mechanics to this one feature? Can they be used elsewhere in the game, or are they specialized to just this single feature? How could they interact with other systems?
 - How do you wish for players to interact with your feature and how should they not interact with it? How is this mechanically enforced?
 
-``` admonish "Implementation & Reference Document"
+``` admonish info "Implementation & Reference Document"
 This section should be expanded upon as your proposal envolves into being an Implementation and Reference Document. 
 ```
 
@@ -86,6 +87,6 @@ This section should be expanded upon as your proposal envolves into being an Imp
 - Are there any uncertainties you would like to see in the playtest? What are your biggest concerns?
 - What would be the scope of the playtest? What is the bare minimum you would need to implement to feel that the playtest accurately represents the feature?
 
-``` admonish "Proposal Document"
+``` admonish info "Proposal Document"
 This section should be removed once your proposal moves into being an Implementation Document.
 ```
