@@ -34,7 +34,7 @@ Directors are responsible for the administration of their department. Administra
 
 **Departmental Policies** - Documentation for staff when working within a department. Policies should give clear guidance when referenced by staff, along with why the policy is there, and what impact the policy has. 
 
-**Procedures**- Procedures should provide staff members with the necessary reference resources. For the specific tasks a role performs, instructions should be documented in a step-by-step manner to facilitate training and information sharing.
+**Procedures** - Procedures should provide staff members with the necessary reference resources. For the specific tasks a role performs, instructions should be documented in a step-by-step manner to facilitate training and information sharing.
 
 ### Task Management & Delegation
 Directors also act as a Producer when working within their department, meaning they keep track of department projects and their statuses. As projects are developed, Directors should reflect that progress in a visible, aggregated spot. 
