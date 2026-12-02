@@ -31,7 +31,7 @@ I’ve put forwards a design doc process here that tries to get around these iss
 
 Internal thread here: <https://forum.spacestation14.com/t/design-docs-burning-skeleton-gif/29191>
 
- ![Proposed Design Doc flow](https://outline.spacestation14.com/api/files.get?sig=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXkiOiJ1cGxvYWRzLzc4MzUyOTg5LWY0ZmQtNDNlMi04YjJiLTEyNmU4MWFkNmJiYi9lNzJlMTY0Yi0zZTkyLTQyODMtODBkZi00MTVkMTAyZDMwNTIvaW1hZ2UucG5nIiwidHlwZSI6ImF0dGFjaG1lbnQiLCJpYXQiOjE3OTU5OTA5ODUsImV4cCI6MTc5NjU5NTc4NX0.JNmYeQbt0WbmEbnmEcfbIiCNdnESR6LxAy4jVPodNsk " =2196x465")
+ ![Proposed Design Doc flow](../assets/images/general-development/feature_proposals/designdocprocesstimeline.drawio.png)
 
 * `Errant`: What happens if there is still dissent during release review, doesn't this make the design doc moot? Alternatively, does a design doc make maintainer consensus irrelevant? 
   * Area expert participation should reduce occurence of conflicts 
