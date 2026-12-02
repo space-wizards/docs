@@ -28,10 +28,6 @@ Head Admins are responsible for organizing and leading the admin team. They are 
 
 Within the Game Admin Team, there are also two sub-roles: Appeals Team and Game Admin Recruitment Team.
 
-Appeals Team handles Ban Appeals for our servers, BEAM team exists to combat ban evasion.
-
-BEAM Team is co-operated by the Security Leads
-
 ### Appeals Team
 
 The Appeals Team role is responsible for handling game server ban appeals. This is primarily done through our forum.
@@ -102,7 +98,7 @@ The Comptroller is a singleton role who handles the finances for the project. Th
 
 ## Legal Management
 
-The Legal Management role is responsible to deal with privacy- or compliance-related subjects. They handle data security/privacy, audit policies to ensure compliance with legal requirements and investigate/resolve user data inquiries or complaints. The Legal Management team will also be responsible for coordinating with external accredited experts when required to ensure legal, privacy or statutory compliance of the project and it’s members.
+The Legal Management role is responsible to deal with privacy- or compliance-related subjects. They handle data security/privacy, audit policies to ensure compliance with legal requirements and investigate/resolve user data inquiries or complaints. The Legal Management team will also be responsible for coordinating with external accredited experts when required to ensure legal, privacy or statutory compliance of the project and its members.
 
 ## Director Secretary
 
