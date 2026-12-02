@@ -14,7 +14,7 @@ The Content Director manages the Content side of the game development, the prove
 
 ## Technical Director
 
-The Technical Director manages the Engine and infrastructure parts of the game development. They are responsible for Robust Toolbox as well as any services that DevOps provide.  
+The Technical Director manages the Engine and infrastructure parts of the game development. They are responsible for Robust Toolbox as well as any services that DevOps provides.  
 
 ## Wiki Manager / Wiki Lead
 
