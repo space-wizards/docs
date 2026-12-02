@@ -384,6 +384,7 @@ Staff
   - [Moderation Policy](en/wizden-staff/moderator/moderation-policy.md)
   - [New Moderator Guide](en/wizden-staff/moderator/new-mod-guide.md)
   - [Discord Appeals](en/wizden-staff/moderator/appeals.md)
+- [Director Responsibilities & Procedures](en/wizden-staff/director-responsibilities-and-procedures.md)
 - [Space Wizards Maintainer List](en/wizden-staff/space-wizards-maintainer-list.md)
 - [Staff Policy](en/wizden-staff/staff-policy.md)
 
