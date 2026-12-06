@@ -2,6 +2,14 @@
 
 Hosting a local sandbox server for playing around is easy, but setting up a large production server supporting hundreds of players is a bit harder. This guide is organized into "levels" corresponding to difficulty.
 
+## Hosting Providers
+
+There are several hosting providers that offer Space Station 14 Servers. We do not recommend using paid providers. Most if not all paid providers have general installations that do not fit the wide codebase ecosystem Space Station 14 has.
+
+If you do not wish to include custom content and do not want to setup a server yourself, you can use [Aquapede](https://aquapede.iterator.systems/server) as a way for you and your friends to play on for free. Aquapede is not affiliated with Wizard's Den, but has been tailored specifically to fit Space Station 14.
+
+Regardless of provider, Wizard's Den cannot offer support when hosting providers are used and in most cases it's easier to port forward a server yourself.
+
 ## Level 0: Local Sandbox Server
 
 ```admonish danger title="Pre-Packaged server builds should not be used for custom content"
