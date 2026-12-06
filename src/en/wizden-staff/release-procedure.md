@@ -40,8 +40,8 @@ The RC sends a reminder to all Maintainers about the upcoming release schedule, 
 
 Going forward until staging cutoff, some discretion with merges should be exercised. Huge changes merged right before cutoff might result in unexpected code or balance issues that would immediately need to be hotfixed on the staging branch.
 
->@Content Maintainer @Engine Maintainer Hello everyone, preparations for the <YYYY-MM> release begin this week. If you have any open PRs that you really need in this release, make sure it's in the Milestones so we can track it.  
-Please be mindful of what you merge in the next few days, to avoid potentially having to hotfix the release candidate. If possible, large or complex PRs should not be merged before staging cutoff.  
+>@Content Maintainer @Engine Maintainer Hello everyone, preparations for the <YYYY-MM> release begin this week. If you have any open PRs that you really need in this release, make sure it's been added to the current milestones so we can track it.  
+Please be mindful of what you merge in the next few days, to avoid potentially having to hotfix the release candidate. If possible, large or complex PRs should not be merged right before staging cutoff.  
 >  
 >Staging Cutoff - Thursday 19:00 UTC  
 >Maintainer Meeting - Saturday 19:00 UTC  
@@ -113,7 +113,7 @@ The staging branch is now the release candidate. Further merges into staging sho
    > * link the Maintainer Meeting doc you just opened
 
 ### 3. Add the list of Feature Changes to the Outline doc
-To avoid constant votes and discussion threads throughout the month for every merge, we do not require full maintainer team review of every PR. But to still maintain team cohesion over these decisions, the feature changes in the release candidate are presented to one last review. A shortened list is created from the release's merges so that maintainers can save some time by not looking at merges with little or no player facing changes.
+>To avoid constant votes and discussion threads throughout the month for every merge, we do not require full maintainer team review of every PR. But to still maintain team cohesion over these decisions, the feature changes in the release candidate are presented to one last review. A shortened list is created from the release's merges so that maintainers can save some time by not looking at merges with little or no player facing changes.
 
 1. Make a formatted list of all merged PRs in the current release
 
@@ -141,7 +141,7 @@ To avoid constant votes and discussion threads throughout the month for every me
 
 1. Maintainers and Producers add topics that need discussion to the Outline doc
 
-2. Maintainers review the feature changes
+2. Maintainers review the feature changes  
     Add any concerns/comments you have directly to the doc, you can also respond to other notes. 
 
     >BLOCKER items
@@ -181,12 +181,13 @@ Only the Feature Review part will be detailed in this procedure.
 ### Feature Reviews, Revert votes
 The host will go through any PRs that have comments and determine for each if they are just observations that might warrant some action in the future, or BLOCKERS which necessitate a vote (if they also get seconded). Other staff present may then speak for or against the concern or the PR.
 
-If at least two Maintainers oppose or want to change a PR, there will be a vote after the meeting. Decide and document **now** what the vote options will be. The default options should be "Unchanged" vs "Revert" for simplicity, but might be more specific options. Preferably the vote should always be only between two options. If the PR's author is present during the meeting, they may be consulted to hear their reasoning.
+If at least two Maintainers oppose a PR or want to change it, there will be a vote after the meeting. Decide and document **now** what the vote options will be. The default options should be "Keep PR" vs "Revert PR" for simplicity, but might be more specific options. Preferably the vote should always be only between two options. If the PR's author is present during the meeting, they may be consulted to hear their reasoning.
 
 The Producers will run the votes once the meeting is over
 
 ### Hotfix votes
-Optionally, some SIMPLE/straightforward changes to the PR may be suggested. Such as tweaking numbers to something **specific**, not just "it should do less damage", removing some specific, concrete part, or fixing a well-defined bug/issue. It should be discussed **who** will/might write this fix, not just hope that someone will start writing it afterward. It does not need to be set in stone or a volunteer from the meeting, but we should have some idea at least. The final deadline for the fix should be chosen right away. Any such changes, if voted, have until the release to be implemented and approved. The vote should also specify what should happen to the feature if the voted changes do not get completed in time. This should probably mean a revert (otherwise the fix could just have waited until after the release).
+Optionally, some SIMPLE/straightforward changes to the PR may be suggested. Such as tweaking numbers to something **specific**, not just "it should do less damage", removing some specific, concrete part, or fixing a well-defined bug/issue. It should be discussed **who** will/might write this fix, not just hope that someone will start writing it afterward. It does not need to be set in stone or a volunteer from the meeting, but we should have some idea at least. The final deadline for the fix should be chosen right away.  
+The vote should also specify what should happen to the feature if the voted changes do not get completed in time. This should probably mean a revert (otherwise the fix could just have waited until after the release).
 
 > All votes, whether for revert or hotfix, are RELEASE BLOCKERS. If some issue is minor enough that we could just release with it, then it might be better to just address it in the next release or hotfix it after release through the regular hotfix procedure.
 
@@ -215,10 +216,11 @@ Each Maintainer vote counts the same, but in the case of a tie, Lead Maintainer 
 * If a vote's result is KEEP, the PR is no longer considered a blocker even if we want to later fix it.
 * If a vote's result is REVERT, create a PR to revert the feature from Staging. This does not require multiple Maintainer approvals - it already has approval from the vote. Since we are reverting a feature from master, before it ever hit stable, remove it from the changelog as well.
    > Changelog entries are created from merged PRs at publish time. Simply edit out any CL entries from the merged PR.
-* If a vote's result is HOTFIX and the hotfix was already completed and approved, merge it now. Note that while the concept of the fix has been approved by the vote, it might still be a good idea to have multiple Maintainers look at it before merging, depending on complexity and ambiguity.
+* If a vote's result is HOTFIX and the hotfix was already completed and approved, merge it now. Note that while the concept of the fix has been approved by the vote, it might still be a good idea to have multiple Maintainers look at it before merging, depending on complexity and ambiguity.  
+    It might be necessary to adjust the changelog on the PR
 * If a vote's result is HOTFIX, and the hotfix is not yet completed or approved, Producers are tasked with ensuring that it gets completed before publish.
 
-## Week 4 - Sunday, 21:00 - The Official Release Time
+## Week 4 - Sunday, 19:00 UTC - The Official Release Time
 
 If at Publish time some Blockers still remain, the Release Coordinator consults any available Producers or Maintainers and decides whether the Blockers can be resolved on the spot (such as by entirely reverting a PR that was supposed to be changed) or if it is necessary to enter a Delay. It should be noted that complex/heavy fixes are highly discouraged, as the 'staging' branch does not have any testing servers.
 
