@@ -38,7 +38,6 @@ General Development
   - [Forking Tips](en/general-development/tips/forking.md)
 - [Feature Proposals](en/general-development/feature-proposals.md)
   - [Feature Proposal Template](en/templates/proposal.md)
-  - [Expected Team Decorum & Usage](en/general-development/feature-proposals/expected-feature-proposal-decorum.md)
 - [Work Groups](en/general-development/work-groups.md)
 - [Game Area Design Documents](en/general-development/game-area-design-doc.md)
 - [Contributing Translations](en/general-development/contributing-translations.md)
@@ -98,6 +97,7 @@ Robust Toolbox
   - [Shaders](en/robust-toolbox/rendering/shaders.md)
   - [Sprites and Icons](en/robust-toolbox/rendering/sprites-and-icons.md)
 - [Serialization](en/robust-toolbox/serialization.md)
+- [Partial Prototypes](en/robust-toolbox/partial-prototypes.md)
 - [Sandboxing](en/robust-toolbox/sandboxing.md)
 - [Content Manifests](en/robust-toolbox/content-manifests.md)
 - [User Data Directory](en/robust-toolbox/user-data-directory.md)
@@ -363,7 +363,9 @@ Staff
 ==============
 
 ----------------------
-- [Project Manager](en/wizden-staff/projectmanager.md)
+- [Space Wizards Role Hierarchy](en/wizden-staff/space-wizards-role-hierarchy.md)
+  - [Development](en/wizden-staff/space-wizards-role-hierarchy/development.md)
+  - [Operations](en/wizden-staff/space-wizards-role-hierarchy/operations.md)
 - [Maintainer](en/wizden-staff/maintainer.md)
   - [Adding New Maintainers](en/wizden-staff/maintainer/adding-new-maintainers.md)
   - [Changing Maintainer Policy](en/wizden-staff/maintainer/changing-maintainer-policy.md)
@@ -372,7 +374,7 @@ Staff
   - [Workgroup Policy](en/wizden-staff/maintainer/maintainer-workgroup-policy.md)
   - [Codeowners Policy](en/wizden-staff/maintainer/codeowners-policy.md)
   - [Content PR Review Procedure](en/wizden-staff/maintainer/content-review-procedure.md)
-  - [Docs PR Review Procedure](en/wizden-staff/maintainer/doc-review-procedure.md)
+  - [Design Docs Procedure](en/wizden-staff/maintainer/design-doc-procedure.md)
   - [Review Whitelist](en/wizden-staff/maintainer/review-whitelist.md)
   - [Hotfix Procedure](en/wizden-staff/maintainer/hotfix-procedure.md)
   - [Triage Procedure](en/wizden-staff/maintainer/triage-procedure.md)
@@ -382,17 +384,26 @@ Staff
   - [Moderation Policy](en/wizden-staff/moderator/moderation-policy.md)
   - [New Moderator Guide](en/wizden-staff/moderator/new-mod-guide.md)
   - [Discord Appeals](en/wizden-staff/moderator/appeals.md)
-- [Space Wizards Role Hierarchy](en/wizden-staff/space-wizards-role-hierarchy.md)
+- [Director Responsibilities & Procedures](en/wizden-staff/director-responsibilities-and-procedures.md)
 - [Space Wizards Maintainer List](en/wizden-staff/space-wizards-maintainer-list.md)
 - [Staff Policy](en/wizden-staff/staff-policy.md)
-- [Staff Conflict Resolution](en/wizden-staff/staff-conflict-resolution.md)
-- [Internal Affairs Team](en/wizden-staff/internal-affairs-team.md)
 
 Maintainer Meetings
 ==============
 
 ----------------------
-
+- [2026-11-21](en/maintainer-meetings/maintainer-meeting-2026-11-21.md)
+- [2026-10-24](en/maintainer-meetings/maintainer-meeting-2026-10-24.md)
+- [2026-09-26](en/maintainer-meetings/maintainer-meeting-2026-09-26.md)
+- [2026-08-22](en/maintainer-meetings/maintainer-meeting-2026-08-22.md)
+- [2026-07-25](en/maintainer-meetings/maintainer-meeting-2026-07-25.md)
+- [2026-06-27](en/maintainer-meetings/maintainer-meeting-2026-06-27.md)
+- [2026-05-23](en/maintainer-meetings/maintainer-meeting-2026-05-23.md)
+- [2026-04-25](en/maintainer-meetings/maintainer-meeting-2026-04-25.md)
+- [2026-04-11](en/maintainer-meetings/maintainer-meeting-2026-04-11.md)
+- [2026-03-28](en/maintainer-meetings/maintainer-meeting-2026-03-28.md)
+- [2026-03-14](en/maintainer-meetings/maintainer-meeting-2026-03-14.md)
+- [2026-02-28](en/maintainer-meetings/maintainer-meeting-2026-02-28.md)
 - [2026-01-31](en/maintainer-meetings/maintainer-meeting-2026-01-31.md)
 - [2026-01-17](en/maintainer-meetings/maintainer-meeting-2026-01-17.md)
 - [2026-01-03](en/maintainer-meetings/maintainer-meeting-2026-01-03.md)

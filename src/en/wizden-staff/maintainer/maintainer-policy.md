@@ -1,7 +1,7 @@
 ﻿# Maintainer Policy
 This is the policy that all maintainers are expected to follow when it comes to behavior and responsibilities. 
 
-This policy applies in addition to the [General Staff](../staff-policy.md) and [Conflict Resolution](../staff-conflict-resolution.md) Polices.
+This policy applies in addition to the [General Staff](../staff-policy.md) policy.
 
 **Breaking any of these rules will result in disiplinary action being taken**
 ## Reviews and Feedback
