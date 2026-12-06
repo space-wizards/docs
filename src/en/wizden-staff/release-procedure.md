@@ -2,11 +2,11 @@
 
 This page describes how our [releases](https://docs.spacestation14.com/en/general-development/codebase-info/releases.html) are handled in practice. We follow a monthly release cycle, where each month a release candidate is made on the staging branch. It goes through a review period where we also apply any necessary hotfixes or adjustments, and concludes with the publish of a new stable version at the end of the month. The contents of each stable version do not actually line up with the calendar months, but for convenience we refer to them by the months in which they were scheduled to be published.
 
->For example, the December release (`wizards-2026-12-v1`) is publised on December 27th, but contains merges from November 19th to December 17th.  
+>For example, the December release (`wizards-2026-12-v1`) is published on December 27th, but contains merges from November 19th to December 17th.  
 >It is still the "December release" even if the publish is delayed until January 2.  
 >If a subsequent stable hotfix is necessary in January before the next monthly release, it would be `wizards-2026-12-v2`.  
 
-The release process is carried out by the Maintainers (mostly the Content Maintiners) and Producers (primarily the Release Coordinator)
+The release process is carried out by the Maintainers (mostly the Content Maintainers) and Producers (primarily the Release Coordinator)
 >Release Coordinator is an informal, temporary role that the Producer team selects for each release cycle.  
 >Most of the Producer team's tasks during the release procedure can be done by any one person, but repeatedly determining and communicating who will be that person for each step would just overcomplicate things. It is basically just "the producer who stands in front and does the things this time". The RC will keep track of and ensure the execution of all important steps, and serve as a central point of contact and organization for the release.  
 >If necessary, the RC role can be handed over temporarily or for the rest of the duration of the release, in case the current RC cannot fully operate due to any problems. Having someone who can properly dedicate time to the release coordination is of utmost importance.
@@ -24,7 +24,7 @@ Weeks 0-2 of the release cycle contain no special events related to our new rele
 >Why is there (sometimes) a Week 0?  
 >The anchor for the entire schedule is that we put the Maintainer Meeting on the 3rd Saturday of the week.  
 >That is Week 3 for the purposes of this procedure, and all other dates are determined from there.  
->But if the month started on a day after thursday, then our "Week 3" will actualy be the fourth week of the month.  
+>But if the month started on a day after Thursday, then our "Week 3" will actually be the fourth week of the month.  
 >In that case the first week of the month is Week 0, by our schedule.  
 >This is unimportant, because there are no scheduled steps in the release cycle before Week 3.
 
@@ -54,7 +54,7 @@ From this point until staging cutoff, the Producers track any remaining (or newl
 ## Week 3 of cycle - Thursday 19:00 UTC - Prepare the new release candidate
 
 ### 0. Review Milestones
-The RC and Producers take final stock of the Milestones for any unmerged PRs.
+The RC and Producers take final stock of the Milestones for any un-merged PRs.
 * P1 (or less important) PRs should either:
    * be left out of the current release
    * delay staging cutoff until they are merged (if the PR is expected to be merged very shortly)
@@ -179,7 +179,7 @@ Only the Feature Review part will be detailed in this procedure.
 *Keep an eye on chat during the meeting for input by staff members who aren't on voice or don't want to interrupt.*
 
 ### Feature Reviews, Revert votes
-The host will go through any PRs that have comments and determine for each if they are just observations that might warrant some action in the future, or BLOCKERS which necessitate a vote (if they also get seconded). Other staf present may then speak for or against the concern or the PR.
+The host will go through any PRs that have comments and determine for each if they are just observations that might warrant some action in the future, or BLOCKERS which necessitate a vote (if they also get seconded). Other staff present may then speak for or against the concern or the PR.
 
 If at least two Maintainers oppose or want to change a PR, there will be a vote after the meeting. Decide and document **now** what the vote options will be. The default options should be "Unchanged" vs "Revert" for simplicity, but might be more specific options. Preferably the vote should always be only between two options. If the PR's author is present during the meeting, they may be consulted to hear their reasoning.
 
@@ -210,10 +210,10 @@ Blocker issues are chased and resolved by Producers and Maintainers.
 If any votes were started, work on their Revert or Hotifx PRs might begin before the vote has officially concluded, but they may not be merged before that time.
 
 When the votes run out, the results are immediately evaluated and actioned by the Producers.
-Each Maintainer vote counts the same, but in the case of a tie, Lead Maintainer votes decide. If it's still a tie, the Release Coordiantor uses their own judgement, but should take the cautious option and consider the vote to mean REVERT or HOTFIX, as applicable.
+Each Maintainer vote counts the same, but in the case of a tie, Lead Maintainer votes decide. If it's still a tie, the Release Coordinator uses their own judgement, but should take the cautious option and consider the vote to mean REVERT or HOTFIX, as applicable.
 
 * If a vote's result is KEEP, the PR is no longer considered a blocker even if we want to later fix it.
-* If a vote's result is REVERT, create a PR to revert the feature from Staging. This does not require multiple maint approvals - it already has approval from the vote. Since we are reverting a feature from master, before it ever hit stable, remove it from the changelog as well.
+* If a vote's result is REVERT, create a PR to revert the feature from Staging. This does not require multiple Maintainer approvals - it already has approval from the vote. Since we are reverting a feature from master, before it ever hit stable, remove it from the changelog as well.
    > Changelog entries are created from merged PRs at publish time. Simply edit out any CL entries from the merged PR.
 * If a vote's result is HOTFIX and the hotfix was already completed and approved, merge it now. Note that while the concept of the fix has been approved by the vote, it might still be a good idea to have multiple Maintainers look at it before merging, depending on complexity and ambiguity.
 * If a vote's result is HOTFIX, and the hotfix is not yet completed or approved, Producers are tasked with ensuring that it gets completed before publish.
@@ -265,7 +265,7 @@ If there are merge conflicts at this step, note that you could publish stable be
 
 
 ### 4. (Recommended) Confirm that each server actually receives the new release after their next restart
-Some servers in the past have failed to pull in the update due to unknown networking reasons. If this happes, contact the infra team to restart the afflicted server.
+Some servers in the past have failed to pull in the update due to unknown networking reasons. If this happens, contact the infra team to restart the afflicted server.
 
 ### 5. Announce that the release is out and all work on it is finished
 
