@@ -49,7 +49,7 @@ Please be mindful of what you merge in the next few days, to avoid potentially h
 
 Bonus points if you replace the times with adaptive discord timestamps
 
-From this point until staging cutoff, the Producers track any remaining (or newly appearing) Milestones, and coordinate with assigned or otherwise relevant Maintainers to get them reviewed and merged before cutoff.
+From this point until staging cutoff, the Producers track any remaining (or newly appearing) items inside release Milestone, and coordinate with people, who are assigned to them, or otherwise relevant Maintainers to get them reviewed and merged before cutoff.
 
 ## Week 3 of cycle - Thursday 19:00 UTC - Prepare the new release candidate
 
