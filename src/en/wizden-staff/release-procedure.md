@@ -97,7 +97,7 @@ What's really important here is that the date is in the title in the 'YYYY-MM' p
 >```
 >Go to https://github.com/space-wizards/space-station-14/milestones and close the current milestone, then create new one.
 
-The staging branch is now the release candidate. Further merges into staging should only be done for the delayed Milestones, and follow the [Hotfix Procedure](https://docs.spacestation14.com/en/wizden-staff/maintainer/hotfix-procedure.html). The Maintainer Meeting may also call votes for some changes or reverts, these are described later.
+The staging branch is now the release candidate. Further merges into staging should only be done for the delayed items from this release Milestone, and follow the [Hotfix Procedure](https://docs.spacestation14.com/en/wizden-staff/maintainer/hotfix-procedure.html). The Maintainer Meeting may also call votes for some changes or reverts, these are described later.
 
 ### 2. Create the Outline doc and open the Release Review Thread
 
