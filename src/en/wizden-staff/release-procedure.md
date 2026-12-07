@@ -22,7 +22,7 @@ Weeks 0-2 of the release cycle contain no special events related to our new rele
 [Hotfixes to the stable branch](https://docs.spacestation14.com/en/wizden-staff/maintainer/hotfix-procedure.html) can be made during any part of the release cycle, **and should have priority over release-related activities.**
 
 >Why is there (sometimes) a Week 0?  
->The anchor for the entire schedule is that we put the Maintainer Meeting on the 3rd Saturday of the week.  
+>The anchor for the entire schedule is that we put the Maintainer Meeting on the 3rd Saturday of the month.  
 >That is Week 3 for the purposes of this procedure, and all other dates are determined from there.  
 >But if the month started on a day after Thursday, then our "Week 3" will actually be the fourth week of the month.  
 >In that case the first week of the month is Week 0, by our schedule.  
