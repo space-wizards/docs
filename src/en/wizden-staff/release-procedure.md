@@ -11,7 +11,7 @@ The release process is carried out by the Maintainers (mostly the Content Mainta
 >Most of the Producer team's tasks during the release procedure can be done by any one person, but repeatedly determining and communicating who will be that person for each step would just overcomplicate things. It is basically just "the producer who stands in front and does the things this time". The RC will keep track of and ensure the execution of all important steps, and serve as a central point of contact and organization for the release.  
 >If necessary, the RC role can be handed over temporarily or for the rest of the duration of the release, in case the current RC cannot fully operate due to any problems. Having someone who can properly dedicate time to the release coordination is of utmost importance.
 
-The times used throughout this document can be deviated from, if deemed necessary by the Producers. But they give baseline expectations for the schedule, and help determine when some part of the process should be considered overdue.
+Timing, specified throughout this document, can be deviated from, if deemed necessary by the Producers. But they give baseline expectations for the schedule, and help determine when some part of the process should be considered overdue.
 
 ![Release process timeline](../assets/images/wizden-staff/publish-timeline.png)
 
