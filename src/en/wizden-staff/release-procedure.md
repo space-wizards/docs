@@ -7,7 +7,7 @@ This page describes how our [releases](https://docs.spacestation14.com/en/genera
 >If a subsequent stable hotfix is necessary in January before the next monthly release, it would be `wizards-2026-12-v2`.  
 
 The release process is carried out by the Maintainers (mostly the Content Maintainers) and Producers (primarily the Release Coordinator)
->Release Coordinator is an informal, temporary role that the Producer team selects for each release cycle.  
+>Release Coordinator (RC for short) is an informal, temporary role that the Producer team selects for each release cycle.  
 >Most of the Producer team's tasks during the release procedure can be done by any one person, but repeatedly determining and communicating who will be that person for each step would just overcomplicate things. It is basically just "the producer who stands in front and does the things this time". The RC will keep track of and ensure the execution of all important steps, and serve as a central point of contact and organization for the release.  
 >If necessary, the RC role can be handed over temporarily or for the rest of the duration of the release, in case the current RC cannot fully operate due to any problems. Having someone who can properly dedicate time to the release coordination is of utmost importance.
 
