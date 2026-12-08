@@ -17,7 +17,7 @@ Timing, specified throughout this document, can be deviated from, if deemed nece
 
 ## Weeks 0-2 of cycle – No tasks
 
-Weeks 0-2 of the release cycle contain no special events related to our new release; PRs are merged to master, and important ones that should be included in the next release can be added to the Milestones. ((create and link documentation for Milestones)) Because the release candidate is on the staging branch, Maintainers can merge to master during most of the release cycle without risk of disruption. Some caution should be exercised in the days right before a staging cutoff (see below).
+Weeks 0-2 of the release cycle contain no special events related to our new release; PRs are merged to master, and important ones that should be included in the next release can be added to the Milestone. Because the release candidate is on the staging branch, Maintainers can merge to master during most of the release cycle without risk of disruption. Some caution should be exercised in the days right before a staging cutoff (see below).
 
 [Hotfixes to the stable branch](https://docs.spacestation14.com/en/wizden-staff/maintainer/hotfix-procedure.html) can be made during any part of the release cycle, **and should have priority over release-related activities.**
 
