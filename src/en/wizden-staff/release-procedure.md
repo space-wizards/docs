@@ -199,7 +199,7 @@ Feedback Pop-Ups is a feature that allows us to request players ingame to provid
 ## Right after the Meeting
 Producers immediately start votes for blocked PRs. Open a Discourse thread in Internal/Maintainers and put all votes in it. Copy the summary of the situation from the meeting notes for anyone who was not present at the Meeting. The recording might not yet be available for review before votes have to be cast.
 
-The votes should run for 1 day, so that every Maintainer can get their chance to vote. Each vote should have only two options plus Abstain: such as Keep/Revert/Abstain, Hotfix/Revert/Abstain, or Keep/Hotfix/Abstain. Abstain votes will not have any effect on the outcome; they merely serve to indicate that someone has seen the vote but is not participating.
+The votes should run for 2 days, so that every Maintainer can get their chance to vote. Each vote should have only two options plus Abstain: such as Keep/Revert/Abstain, Hotfix/Revert/Abstain, or Keep/Hotfix/Abstain. Abstain votes will not have any effect on the outcome; they merely serve to indicate that someone has seen the vote but is not participating.
 >Binary votes leave no requirement for interpretation when they finish, so we don't need to have the Maintainer team assembled for closing up the release. Whoever is there can enact the results, even if alone, with no special pressure or responsibility for making "the correct call", since it has already been determined by (the best available) consensus.
 
 Afterwards, link the threads in #ongoing-votes and ping all maintainers.
