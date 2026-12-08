@@ -135,7 +135,7 @@ The staging branch is now the release candidate. Further merges into staging sho
 
 4. If we start doing community updates, the Community Team should at this point be notified about the upcoming release.
 
->@Community Team please take a look at our new milestone <put link to milestone here> and pick things for release notes!
+>@Community Team please take a look at our new milestone <put link PR search with milestone in filter> and pick things for release notes!
 
 ## Until the Meeting - Review PRs in list
 
