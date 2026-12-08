@@ -225,12 +225,12 @@ If any such action had to be taken, check if the changelog needs to be updated a
 
 ## Week 4 - Sunday, 19:00 UTC - The Official Release Time
 
-If at Publish time some Blockers still remain, the Release Coordinator consults any available Producers or Maintainers and decides whether the Blockers can be resolved on the spot (such as by entirely reverting a PR that was supposed to be changed) or if it is necessary to enter a Delay. It should be noted that complex/heavy fixes are highly discouraged, as the 'staging' branch does not have any testing servers.
+If at Publish time some Blockers still remain, the RC consults any available Producers or Maintainers and decides whether the Blockers can be resolved on the spot (such as by entirely reverting a PR that was supposed to be changed) or if it is necessary to enter a Delay. It should be noted that complex/heavy fixes are highly discouraged, as the 'staging' branch does not have any testing servers.
 
 If no blockers remain, go to The Release.
 
 ## Delay
-If some Blockers remain and were severe enough to warrant Delaying the entire release, the Release Coordinator should reach out to the participating teams to resolve the situation and go to Release as soon as possible.
+If some Blockers remain and were severe enough to warrant Delaying the entire release, the RC should reach out to the participating teams to resolve the situation and go to Release as soon as possible.
 
 ## The Release
 
@@ -278,4 +278,4 @@ Notify maintainers that all work related to the release is finished.
 
 >@Content Maintainer @Engine Maintainer Release '<version>' has been completed; it's out on the CDN. If you notice any critical problems, please share them and make sure to prioritize hotfixes or reverts over other kinds of work.
 
-The 'Release Coordinator' is freed from his contract and may now touch grass. Producers and Maintainers monitor the success of the publish, paying extra attention to Admin and Downstream feedback. But any subsequent work falls under the regular maintainer or hotfix procedures, and is beyond the scope of this policy.
+The Release Coordinator is freed from their contract and may now touch grass. Producers and Maintainers monitor the success of the publish, paying extra attention to Admin and Downstream feedback. But any subsequent work falls under the regular maintainer or hotfix procedures, and is beyond the scope of this policy.
