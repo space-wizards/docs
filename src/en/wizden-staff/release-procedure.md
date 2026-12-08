@@ -43,8 +43,8 @@ Going forward until staging cutoff, some discretion with merges should be exerci
 >@Content Maintainer @Engine Maintainer Hello everyone, preparations for the <YYYY-MM> release begin this week. If you have any open PRs that you really need in this release, make sure it's been added to the current milestones so we can track it.  
 Please be mindful of what you merge in the next few days, to avoid potentially having to hotfix the release candidate. If possible, large or complex PRs should not be merged right before staging cutoff.  
 >  
->Staging Cutoff - Thursday 19:00 UTC
->Maintainer Meeting - Saturday 19:00 UTC
+>Staging Cutoff - Thursday 19:00 UTC  
+>Maintainer Meeting - Saturday 19:00 UTC  
 >Release Publish - next week Sunday 19:00 UTC
 
 Bonus points if you replace the UTC date-times in the message with [discord timestamps](https://sesh.fyi/timestamp/)
