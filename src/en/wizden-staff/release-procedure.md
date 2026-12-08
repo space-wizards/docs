@@ -213,12 +213,15 @@ If any votes were started, work on their Revert or Hotifx PRs might begin before
 When the votes run out, the results are immediately evaluated and actioned by the Producers.
 Each Maintainer vote counts the same, but in the case of a tie, Lead Maintainer votes decide. If it's still a tie, the Release Coordinator uses their own judgement, but should take the cautious option and consider the vote to mean REVERT or HOTFIX, as applicable.
 
-* If a vote's result is KEEP, the PR is no longer considered a blocker even if we want to later fix it.
-* If a vote's result is REVERT, create a PR to revert the feature from Staging. This does not require multiple Maintainer approvals - it already has approval from the vote. Since we are reverting a feature from master, before it ever hit stable, remove it from the changelog as well.
-   > Changelog entries are created from merged PRs at publish time. Simply edit out any CL entries from the merged PR.
+* If a vote's result is KEEP, the PR is no longer considered a blocker even if we want to fix or adjust it later.
+* If a vote's result is REVERT, create a PR to revert the feature from Staging. This does not require multiple Maintainer approvals - it already has approval from the vote.
 * If a vote's result is HOTFIX and the hotfix was already completed and approved, merge it now. Note that while the concept of the fix has been approved by the vote, it might still be a good idea to have multiple Maintainers look at it before merging, depending on complexity and ambiguity.  
-    It might be necessary to adjust the changelog on the PR
 * If a vote's result is HOTFIX, and the hotfix is not yet completed or approved, Producers are tasked with ensuring that it gets completed before publish.
+
+If any such action had to be taken, check if the changelog needs to be updated as well.
+> The Changelog of the stable version is updated at publish time, from the changelog entries on each merged PR.
+> If a PR that was merged during this release cycle has to be reverted, add no changelog to the revert PR. Instead, remove the changelog entry from the original PR.
+> If a PR that was merged during this release is altered, add no changelog to the hotfix PR. Instead, check to original PR's changelog and if necessary, reword it.
 
 ## Week 4 - Sunday, 19:00 UTC - The Official Release Time
 
