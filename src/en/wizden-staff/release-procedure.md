@@ -157,7 +157,7 @@ The staging branch is now the release candidate. Further merges into staging sho
     
     Once you finished reviewing, add yourself to the "finished reviewing" list in the doc.
 
-3. Producers establish ahead of time who will host the maintainer meeting, record it (generally the host) and take notes/update the doc during the meeting
+3. Producers establish ahead of time who will be leading the maintainer meeting (facilitation of meeting, moving from topic-to-topic, calling out for participants to voice opinions, etc - referred as "host" role later on), who will record and take notes/update the doc during the meeting (split roles for more efficiency, when possible).
 
 #### In Absentia
 
