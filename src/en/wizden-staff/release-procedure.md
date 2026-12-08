@@ -70,7 +70,7 @@ The RC creates the new release candidate. Run the [Rotate release milestone](htt
 
 > e.x. During the December release (wizards-2026-12-v1), run this workflow with January's version tag: "wizards-2027-01-v1"
 
-What's really important here is that the date is in the title in the 'YYYY-MM' pattern. The script identifies the newest open milestone that contains this format as the current milestone.
+What's really important here is that the date is in the title in the 'YYYY-MM' pattern. The script looks through open milestones and closes the one that matches this format.
 
 * it merges `master` into `staging` with a merge commit and pushes it - the **oldest** commit in the update is `staging` right before that merge, the **newest** is the `master` commit that was merged in;
 * it prints the commit range, the compare URL, the full list of commits (PRs) in that range, and a ready-to-paste Release Review Thread skeleton into the run summary (top of the run page)
