@@ -275,4 +275,4 @@ Notify maintainers that all work related to the release is finished.
 
 >@Content Maintainer @Engine Maintainer Release '<version>' has been completed; it's out on the CDN. If you notice any critical problems, please share them and make sure to prioritize hotfixes or reverts over other kinds of work.
 
-The 'Release Coordinator' is freed from his contract and may now touch grass. Producers and Maintainers monitor the success of the publish, and if any urgent fixes/reverts that might surface once the new version is available to players. Pay extra attention to Admin and Downstream feedback.
+The 'Release Coordinator' is freed from his contract and may now touch grass. Producers and Maintainers monitor the success of the publish, paying extra attention to Admin and Downstream feedback. But any subsequent work falls under the regular maintainer or hotfix procedures, and is beyond the scope of this policy.
