@@ -54,7 +54,7 @@ From this point until staging cutoff, the Producers track any remaining (or newl
 ## Week 3 of cycle - Thursday 19:00 UTC - Prepare the new release candidate
 
 ### 0. Review Milestones
-The RC and Producers take final stock of the Milestones for any un-merged PRs.
+The RC and Producers take a final look at the items in the release Milestone to identify any unmerged PRs..
 * P1 (or less important) PRs should either:
    * be left out of the current release
    * delay staging cutoff until they are merged (if the PR is expected to be merged very shortly)
