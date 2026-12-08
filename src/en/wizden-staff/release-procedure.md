@@ -129,7 +129,7 @@ The staging branch is now the release candidate. Further merges into staging sho
 
 3. Notify Maintainers in the discord 'Release Review Thread' that the meeting doc and review list are available.
 
->@ContentMaintainer PR Review list is up, please go over the list and leave any notes you have. Reminder to please use the 'BLOCKER' keyword for PRs that you view as problematic and wish to revert or change before release.  
+>@Content Maintainer PR Review list is up, please go over the list and leave any notes you have. Reminder to please use the 'BLOCKER' keyword for PRs that you view as problematic and wish to revert or change before release.  
 >Make sure to add yourself to the 'finished reviewing' section after looking at all of the items on the list.  
 >As always, Maintainers are welcome to give the full unfiltered commit list a check to make sure we did not miss anything that should have been included. The full list is available on github, see the pinned post.
 
