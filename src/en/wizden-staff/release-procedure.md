@@ -112,8 +112,6 @@ The staging branch is now the release candidate. Further merges into staging sho
 
 1. RC creates the upcoming Maintainer Meeting doc from the [template](https://outline.spacestation14.com/doc/20xx-xx-xx-maintainer-meeting-template-Pb5bwE11Ma).
 
-   ((Change proc to create the main meeting for next month?, so staff can add topics and blockers in advance?))
-   
 2. RC creates the discord Release Review Thread in #maint-reviews, titled `YYYY-MM Release Review Thread`. Copy the skeleton from the cutoff workflow run summary: fill in the release date and the link to the Outline doc.
    > Manual setup:
    > * Title format: "YYYY-MM Release Review Thread"
