@@ -3,9 +3,9 @@
 This page describes how our [releases](https://docs.spacestation14.com/en/general-development/codebase-info/releases.html) are handled in practice. We follow a monthly release cycle, where each month a release candidate is made on the staging branch. It goes through a review period where we also apply any necessary hotfixes or adjustments, and concludes with the publish of a new stable version at the end of the month. The contents of each stable version do not actually line up with the calendar months, but for convenience we refer to them by the months in which they were scheduled to be published.
 
 ```admonish info "Example"
->For example, the December release (`wizards-2026-12-v1`) is published on December 27th, but contains merges from November 19th to December 17th.  
->It is still the "December release" even if the publish is delayed until January 2.  
->If a subsequent stable hotfix is necessary in January before the next monthly release, it would be `wizards-2026-12-v2`.  
+For example, the December release (`wizards-2026-12-v1`) is published on December 27th, but contains merges from November 19th to December 17th.  
+It is still the "December release" even if the publish is delayed until January 2.  
+If a subsequent stable hotfix is necessary in January before the next monthly release, it would be `wizards-2026-12-v2`.  
 ```
 
 The release process is carried out by the Maintainers (mostly the Content Maintainers) and Producers (primarily the Release Coordinator)
@@ -74,7 +74,7 @@ The RC and Producers take a final look at the items in the release Milestone to 
 The RC creates the new release candidate. Run the [Rotate release milestone](https://github.com/space-wizards/space-station-14/actions/workflows/rotate-release-milestone.yml) workflow to update the staging branch, close the current Milestone tracker and generate the one for the NEXT release.
 
 ```admonish warning "Example"
-> e.x. During the December release (wizards-2026-12-v1), run this workflow with January's version tag: "wizards-2027-01-v1"
+e.x. During the December release (wizards-2026-12-v1), run this workflow with January's version tag: "wizards-2027-01-v1"
 ```
 
 What's really important here is that the date is in the title in the 'YYYY-MM' pattern. The script looks through open milestones and closes the one that matches this format.
@@ -197,7 +197,7 @@ Optionally, some SIMPLE/straightforward changes to the PR may be suggested. Such
 The vote should also specify what should happen to the feature if the voted changes do not get completed in time. This should probably mean a revert (otherwise the fix could just have waited until after the release).
 
 ```admonish warning "Reminder"
-> All votes, whether for revert or hotfix, are RELEASE BLOCKERS. If some issue is minor enough that we could just release with it, then it might be better to just address it in the next release or hotfix it after release through the regular hotfix procedure.
+All votes, whether for revert or hotfix, are RELEASE BLOCKERS. If some issue is minor enough that we could just release with it, then it might be better to just address it in the next release or hotfix it after release through the regular hotfix procedure.
 ```
 
 ### Evaluate active Feedback Pop-Up
@@ -229,9 +229,9 @@ Each Maintainer vote counts the same, but in the case of a tie, Lead Maintainer 
 
 If any such action had to be taken, check if the changelog needs to be updated as well.
 ```admonish warning "Reminder"
-> The Changelog of the stable version is updated at publish time, from the changelog entries on each merged PR.
-> If a PR that was merged during this release cycle has to be reverted, add no changelog to the revert PR. Instead, remove the changelog entry from the original PR.
-> If a PR that was merged during this release is altered, add no changelog to the hotfix PR. Instead, check to original PR's changelog and if necessary, reword it.
+The Changelog of the stable version is updated at publish time, from the changelog entries on each merged PR.
+If a PR that was merged during this release cycle has to be reverted, add no changelog to the revert PR. Instead, remove the changelog entry from the original PR.
+If a PR that was merged during this release is altered, add no changelog to the hotfix PR. Instead, check to original PR's changelog and if necessary, reword it.
 ```
 ## Week 4 - Sunday, 19:00 UTC - The Official Release Time
 
