@@ -30,14 +30,16 @@ Weeks 0-2 of the release cycle contain no special events related to our new rele
 >In that case the first week of the month is Week 0, by our schedule.  
 >This is unimportant, because there are no scheduled steps in the release cycle before Week 3.
 
-## Week 3 of cycle – Release activities begin
+```admonish warning "IMPORTANT"
 No later than Week 3 Monday, the RC is chosen by the Producers.
+```
+
+## Week 3 of cycle - Monday 19:00 UTC
 
 The RC should start by creating a new instance of [the checklist](https://outline.spacestation14.com/settings/templates/release-check-list-Qacv6vN8XM) and should keep it up to date throughout the release process.
 
 The checklist is a tool to make sure nothing is missed and to make it easier for other member of the team (everyone can see checklist current state) to follow along with the process. It does not take precedence over the release procedure described in this document, nor is it's completion mandatory for the release procedure to be completed successfully.
 
-## Week 3 of cycle - Monday 19:00 UTC - Final stretch for merges
 
 Going forward until staging cutoff, some discretion with merges should be exercised. Huge changes merged right before cutoff might result in unexpected code or balance issues that would immediately need to be hotfixed on the staging branch.
 
