@@ -2,16 +2,18 @@
 
 This page describes how our [releases](https://docs.spacestation14.com/en/general-development/codebase-info/releases.html) are handled in practice. We follow a monthly release cycle, where each month a release candidate is made on the staging branch. It goes through a review period where we also apply any necessary hotfixes or adjustments, and concludes with the publish of a new stable version at the end of the month. The contents of each stable version do not actually line up with the calendar months, but for convenience we refer to them by the months in which they were scheduled to be published.
 
+```admonish info "Example"
 >For example, the December release (`wizards-2026-12-v1`) is published on December 27th, but contains merges from November 19th to December 17th.  
 >It is still the "December release" even if the publish is delayed until January 2.  
 >If a subsequent stable hotfix is necessary in January before the next monthly release, it would be `wizards-2026-12-v2`.  
+```
 
 The release process is carried out by the Maintainers (mostly the Content Maintainers) and Producers (primarily the Release Coordinator)
 >Release Coordinator (RC for short) is an informal, temporary role that the Producer team selects for each release cycle.  
 >Most of the Producer team's tasks during the release procedure can be done by any one person, but repeatedly determining and communicating who will be that person for each step would just overcomplicate things. It is basically just "the producer who stands in front and does the things this time". The RC will keep track of and ensure the execution of all important steps, and serve as a central point of contact and organization for the release.  
 >If necessary, the RC role can be handed over temporarily or for the rest of the duration of the release, in case the current RC cannot fully operate due to any problems. Having someone who can properly dedicate time to the release coordination is of utmost importance.
 
-Timing, specified throughout this document, can be deviated from, if deemed necessary by the Producers. But they give baseline expectations for the schedule, and help determine when some part of the process should be considered overdue.
+The dates, specified throughout this document, can be deviated from, if deemed necessary by the Producers. But they give baseline expectations for the schedule, and help determine when some part of the process should be considered overdue.
 
 ![Release process timeline](../assets/images/wizden-staff/publish-timeline.png)
 
@@ -36,16 +38,19 @@ The RC should start by creating a new instance of [the checklist](https://outlin
 The checklist is a tool to make sure nothing is missed and to make it easier for other member of the team (everyone can see checklist current state) to follow along with the process. It does not take precedence over the release procedure described in this document, nor is it's completion mandatory for the release procedure to be completed successfully.
 
 ## Week 3 of cycle - Monday 19:00 UTC - Final stretch for merges
-The RC sends a reminder to all Maintainers about the upcoming release schedule, and to identify themselves as the RC for this release. This also serves as a last reminder for Maintainers to add any last required PRs to the Milestones as soon as possible. You can use the below message
 
 Going forward until staging cutoff, some discretion with merges should be exercised. Huge changes merged right before cutoff might result in unexpected code or balance issues that would immediately need to be hotfixed on the staging branch.
 
+The Release Coordinator sends a reminder to all Maintainers about the upcoming release schedule, and identifies themselves as the RC for this release. This also serves as a last reminder for Maintainers to add any required Pull Requests to the Milestones as soon as possible. You can use the following message as a template to make the announcement:
+
 >@Content Maintainer @Engine Maintainer Hello everyone, preparations for the <YYYY-MM> release begin this week. If you have any open PRs that you really need in this release, make sure it's been added to the current milestones so we can track it.  
-Please be mindful of what you merge in the next few days, to avoid potentially having to hotfix the release candidate. If possible, large or complex PRs should not be merged right before staging cutoff.  
+>Please be mindful of what you merge in the next few days, to avoid potentially having to hotfix the release candidate. If possible, large or complex PRs should not be merged right before staging cutoff.  
 >  
 >Staging Cutoff - Thursday 19:00 UTC  
 >Maintainer Meeting - Saturday 19:00 UTC  
 >Release Publish - next week Sunday 19:00 UTC
+
+Remember to put the correct date in the `<YYYY-MM>` bit.
 
 Bonus points if you replace the UTC date-times in the message with [discord timestamps](https://sesh.fyi/timestamp/)
 
@@ -54,21 +59,23 @@ From this point until staging cutoff, the Producers track any remaining (or newl
 ## Week 3 of cycle - Thursday 19:00 UTC - Prepare the new release candidate
 
 ### 0. Review Milestones
-The RC and Producers take a final look at the items in the release Milestone to identify any unmerged PRs..
+The RC and Producers take a final look at the items in the release Milestone to identify any unmerged PRs.
 * P1 (or less important) PRs should either:
    * be left out of the current release
    * delay staging cutoff until they are merged (if the PR is expected to be merged very shortly)
    * be ignored until after staging cutoff, then either merged directly to staging via hotfix rules or left out of the current release
-* P3⁄4 PRs must be merged before we can publish. This can be done by either:
-   * delay staging cutoff (if the PR is expected to be merged very shortly)
-   * ignore the PR until after staging cutoff, then merge it directly to staging via hotfix rules
-* P0 PRs follow the hotfix procedure, and should only be relevant here if they do not impact the current stable branch. Treat those PRs similarly to P3/4, with the difference that if they end up merged directly to staging, immediately also merge staging back to master so the fix deploys to the test server(s) as soon as possible.
+* P3⁄4 PRs are release blockers, and must be merged before we can publish. This can be done by either:
+   * delaying the staging cutoff (if the PR is expected to be merged very shortly)
+   * merging the PR directly to staging **after** the cutoff via [hotfix rules](https://docs.spacestation14.com/en/wizden-staff/maintainer/hotfix-procedure.html)
+* P0 PRs follow the [hotfix procedure](https://docs.spacestation14.com/en/wizden-staff/maintainer/hotfix-procedure.html), and should only be relevant here if they do not impact the current stable branch. Treat those PRs similarly to P3/4, with the difference that if they end up merged directly to staging, immediately also merge staging back to master so the fix deploys to the test server(s) as soon as possible.
 
 ### 1. Cut the staging branch
 
 The RC creates the new release candidate. Run the [Rotate release milestone](https://github.com/space-wizards/space-station-14/actions/workflows/rotate-release-milestone.yml) workflow to update the staging branch, close the current Milestone tracker and generate the one for the NEXT release.
 
+```admonish warning "Example"
 > e.x. During the December release (wizards-2026-12-v1), run this workflow with January's version tag: "wizards-2027-01-v1"
+```
 
 What's really important here is that the date is in the title in the 'YYYY-MM' pattern. The script looks through open milestones and closes the one that matches this format.
 
@@ -113,7 +120,7 @@ The staging branch is now the release candidate. Further merges into staging sho
    > * link the Maintainer Meeting doc you just opened
 
 ### 3. Add the list of Feature Changes to the Outline doc
->To avoid constant votes and discussion threads throughout the month for every merge, we do not require full maintainer team review of every PR. But to still maintain team cohesion over these decisions, the feature changes in the release candidate are presented to one last review. A shortened list is created from the release's merges so that maintainers can save some time by not looking at merges with little or no player facing changes.
+To avoid constant votes and discussion threads throughout the month for every merge, we do not require full maintainer team review of every PR. But to still maintain team cohesion over these decisions, the feature changes in the release candidate are presented to one last review. A shortened list is created from the release's merges so that maintainers can save some time by not looking at merges with little or no player facing changes.
 
 1. Make a formatted list of all merged PRs in the current release
 
@@ -133,7 +140,7 @@ The staging branch is now the release candidate. Further merges into staging sho
 >Make sure to add yourself to the 'finished reviewing' section after looking at all of the items on the list.  
 >As always, Maintainers are welcome to give the full unfiltered commit list a check to make sure we did not miss anything that should have been included. The full list is available on github, see the pinned post.
 
-4. If we start doing community updates, the Community Team should at this point be notified about the upcoming release.
+4. If we are doing a community update, the Community Team should be notified about the upcoming release.
 
 >@Community Team please take a look at our new milestone <put link PR search with milestone in filter> and pick things for release notes!
 
@@ -179,7 +186,7 @@ Only the Feature Review part will be detailed in this procedure.
 *Keep an eye on chat during the meeting for input by staff members who aren't on voice or don't want to interrupt.*
 
 ### Feature Reviews, Revert votes
-The host will go through any PRs that have comments and determine for each if they are just observations that might warrant some action in the future, or BLOCKERS which necessitate a vote (if they also get seconded). Other staff present may then speak for or against the concern or the PR.
+The host of the meeting will go through any PRs that have comments and determine for each if they are just observations that might warrant some action in the future, or BLOCKERS which necessitate a vote (if they also get seconded). Other staff present may then speak for or against the concern or the PR.
 
 If at least two Maintainers oppose a PR or want to change it, there will be a vote after the meeting. Decide and document **now** what the vote options will be. The default options should be "Keep PR" vs "Revert PR" for simplicity, but might be more specific options. Preferably the vote should always be only between two options. If the PR's author is present during the meeting, they may be consulted to hear their reasoning.
 
@@ -189,7 +196,9 @@ The Producers will run the votes once the meeting is over
 Optionally, some SIMPLE/straightforward changes to the PR may be suggested. Such as tweaking numbers to something **specific**, not just "it should do less damage", removing some specific, concrete part, or fixing a well-defined bug/issue. It should be discussed **who** will/might write this fix, not just hope that someone will start writing it afterward. It does not need to be set in stone or a volunteer from the meeting, but we should have some idea at least. The final deadline for the fix should be chosen right away.  
 The vote should also specify what should happen to the feature if the voted changes do not get completed in time. This should probably mean a revert (otherwise the fix could just have waited until after the release).
 
+```admonish warning "Reminder"
 > All votes, whether for revert or hotfix, are RELEASE BLOCKERS. If some issue is minor enough that we could just release with it, then it might be better to just address it in the next release or hotfix it after release through the regular hotfix procedure.
+```
 
 ### Evaluate active Feedback Pop-Up
 Feedback Pop-Ups is a feature that allows us to request players ingame to provide feedback for specific topics/PRs. As part of the meeting, go through the current active `FeedbackPopup` protoypes in `Resources/Prototypes/FeedbackPopup/feedbackpopups.yml` and evaluate which should be removed, remain on master, or provided to the stable servers.
@@ -219,10 +228,11 @@ Each Maintainer vote counts the same, but in the case of a tie, Lead Maintainer 
 * If a vote's result is HOTFIX, and the hotfix is not yet completed or approved, Producers are tasked with ensuring that it gets completed before publish.
 
 If any such action had to be taken, check if the changelog needs to be updated as well.
+```admonish warning "Reminder"
 > The Changelog of the stable version is updated at publish time, from the changelog entries on each merged PR.
 > If a PR that was merged during this release cycle has to be reverted, add no changelog to the revert PR. Instead, remove the changelog entry from the original PR.
 > If a PR that was merged during this release is altered, add no changelog to the hotfix PR. Instead, check to original PR's changelog and if necessary, reword it.
-
+```
 ## Week 4 - Sunday, 19:00 UTC - The Official Release Time
 
 If at Publish time some Blockers still remain, the RC consults any available Producers or Maintainers and decides whether the Blockers can be resolved on the spot (such as by entirely reverting a PR that was supposed to be changed) or if it is necessary to enter a Delay. It should be noted that complex/heavy fixes are highly discouraged, as the 'staging' branch does not have any testing servers.
