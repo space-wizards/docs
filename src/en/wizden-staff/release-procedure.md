@@ -65,7 +65,8 @@ The RC and Producers take a final look at the items in the release Milestone to 
 * P1 (or less important) PRs should either:
    * be left out of the current release
    * delay staging cutoff until they are merged (if the PR is expected to be merged very shortly)
-   * be ignored until after staging cutoff, then either merged directly to staging via hotfix rules or left out of the current release
+   * be ignored and be left out of the current release
+   * if its deemed as needed for this cycle, it can be relabelled to P3⁄4 and you can follow the procedure below
 * P3⁄4 PRs are release blockers, and must be merged before we can publish. This can be done by either:
    * delaying the staging cutoff (if the PR is expected to be merged very shortly)
    * merging the PR directly to staging **after** the cutoff via [hotfix rules](https://docs.spacestation14.com/en/wizden-staff/maintainer/hotfix-procedure.html)
