@@ -30,3 +30,12 @@ The files associated with mapping, all use .yml format
 - **Grid File** - A file that contains only one orphaned grid entity, that means that you can't use it alone and need a parent, aka the map to work. The file doesn't contain map entity. 
 - **Map File** - A file that contains 1 map entity and at least 1 grid entity. Map file is used alongside map prototype to function for normal gameplay. It is also used to spawn multiple grids in a set.
 - **Map Prototype File** - A file that controls the spawning of the map file and grid files as well as it controls the amount of job spawns in the game itself
+
+
+### some other stuff i will write about later i guess
+
+- initialized map
+- frozen map
+- mapping tools
+- mapping editor
+- idk what else gua
