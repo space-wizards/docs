@@ -165,14 +165,10 @@ Space Station 14
 	- [Proposals]()
 
 - [Mapping](en/space-station-14/mapping.md)
-	- [PR Guidelines](en/space-station-14/mapping/guidelines.md)
-	
+    - [Getting Started](en/space-station-14/mapping/guides/general-guide.md)
+	- [Mapping Checklist](en/space-station-14/mapping/guidelines.md)
+	- [Glossary](en/space-station-14/mapping/terminology.md)
 	- [Dungeons](en/space-station-14/mapping/dungeons.md)
-	
-	- [Guides]()
-		- [General Guide](en/space-station-14/mapping/guides/general-guide.md)
-
-	- [Proposals]()
 
 - [Player Interaction](en/space-station-14/player-interaction.md)
 	- [PR Guidelines]()
