@@ -3,8 +3,8 @@ Space Wizards Development Wiki
 
 [The Robust Book](index.md)
 
-Meta
-====
+About This Book
+===============
 
 ----------------------
 - [Guide to Editing Docs](en/meta/guide-to-editing-docs.md)
@@ -35,12 +35,7 @@ General Development
   - [Config File Reference](en/general-development/tips/config-file-reference.md)
   - [YAML Crash Course](en/general-development/tips/yaml-crash-course.md)
   - [Forking Tips](en/general-development/tips/forking.md)
-- [Feature Proposals](en/general-development/feature-proposals.md)
-  - [Feature Proposal Template](en/templates/proposal.md)
-- [Work Groups](en/general-development/work-groups.md)
-- [Game Area Design Documents](en/general-development/game-area-design-doc.md)
 - [Contributing Translations](en/general-development/contributing-translations.md)
-- [Github Moderation Guidelines](en/general-development/github-moderation-guidelines.md)
 
 SS14 By Example
 ===============
@@ -117,9 +112,12 @@ Space Station 14
 ================
 
 ----------------------
-
-- [Core Design](en/space-station-14/core-design.md)
-  - [Design Principles](en/space-station-14/core-design/design-principles.md)
+- [Design]()
+  - [Feature Proposals](en/general-development/feature-proposals.md)
+    - [Feature Proposal Template](en/templates/proposal.md)
+  - [Core Design](en/space-station-14/core-design.md)
+    - [Design Principles](en/space-station-14/core-design/design-principles.md)
+  - [Game Area Design Documents](en/general-development/game-area-design-doc.md)
 
 - [Core Tech]()
 	- [PR Guidelines]()
@@ -387,6 +385,7 @@ Staff
   - [Moderation Policy](en/wizden-staff/moderator/moderation-policy.md)
   - [New Moderator Guide](en/wizden-staff/moderator/new-mod-guide.md)
   - [Discord Appeals](en/wizden-staff/moderator/appeals.md)
+  - [Github Moderation Guidelines](en/general-development/github-moderation-guidelines.md)
 - [Director Responsibilities & Procedures](en/wizden-staff/director-responsibilities-and-procedures.md)
 - [Space Wizards Maintainer List](en/wizden-staff/space-wizards-maintainer-list.md)
 - [Staff Policy](en/wizden-staff/staff-policy.md)
