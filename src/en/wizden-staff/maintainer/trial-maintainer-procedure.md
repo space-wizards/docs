@@ -12,10 +12,10 @@ Trial maintainers perform the function of full maintainers with several restrict
 
 Contributors interested in becoming a maintainer will make an application on the forums.
 
-Once an application is received, a maintainer internal thread will be made, immediately, by the content director with a link to the application. 
+Once an application is received, a maintainer internal thread will be made within a week by the content director or delegate with a link to the application. Low effort and troll applications will be immediately discarded without making a thread.
 
 
-A simple background check is then performed:
+Creation of thread should be coupled with asking specific roles for feedback on applicant:
 
 
 1. Moderators are requested to check for any relevant notes
@@ -42,10 +42,14 @@ A non-anonymous vote runs for one week, with the options of 
 * Neutral
 * Decline
 
-If neutral is above 50% of the total, the vote fails. If decline exceeds accept, the vote fails.
+If neutral is above 50% of the total, the vote fails. If decline exceeds 25% of the total, the vote fails.
 
 
-Any maintainer voting to decline should leave a comment or DM to the content director explaining why. It does not need to be in-depth but will integrate into failure justification. \nIf a vote fails, maintainers will be asked to provide a justification as to why which will be shared with the candidate on their application page, or via DM if the reasoning is sensitive. This feedback should be provided in as positive a way as possible. They may reapply after six months.
+Any maintainer voting to decline should leave a comment or DM to the content director explaining why. It does not need to be in-depth but will integrate into failure justification. 
+
+If a trial candidate is possibly a priority due to applying for a weak maintainer area, high value/high skill candidate, a second vote is added to the thread as a simple yes/no. If this vote passes, the trial will be placed at the head of the queue.
+
+\nIf a vote fails, maintainers will be asked to provide a justification as to why which will be shared with the candidate on their application page, or via DM if the reasoning is sensitive. This feedback should be provided in as positive a way as possible. They may reapply after six months.
 
 If a vote passes, the candidate is informed and added to the queue of trials.
 
@@ -53,7 +57,7 @@ The thread is then archived and hidden to ensure any sensitive feedback is kept 
 
 ## Trial Process
 
-Trials will be taken from the queue by a volunteering primary and secondary mentor. Mentors are encouraged to take the longest waiting trial in the queue, but are not required to. 
+Trials will be taken from the queue by a volunteering primary and secondary mentor. The primary mentor must match the same specialization as the trial. Mentors are take the longest waiting trial in the queue, but are not required to. 
 
 Should the primary mentor become unavailable, the secondary mentor automatically becomes primary and a new secondary is recruited. Maintainers may be secondary mentors for as many trials as they feel comfortable supporting, but primary mentors must be one to one.
 
@@ -69,17 +73,17 @@ Trials should be encouraged to revisit any PRs they reviewed prior to being acce
 
 ## Graduation
 
-Once the primary mentor feels that the trial is ready to graduate, they consult with the secondary mentor. There are no minimum or maximum duration of a trial, but the nominal duration is two months.
+Once the primary mentor feels that the trial is ready to graduate, they consult with the secondary mentor. There is no maximum duration of a trial, but the nominal duration is two months. The trial must be at least a week with one weekly checkup.
 
 To graduate, a trial must have proven themselves to be responsible and understand the correct process for reviewing and merging PRs as well as understanding the limitations of their own capabilities.
 
 If both mentors agree, an **__anonymous__** vote for all maintainers is then started with following options:
 
 * Graduate
-* Do not graduate
+* Continue Mentoring
 * Abstain
 
-That runs for three days. Abstain votes have no effect. If the vote fails, the trial remains a trial.
+That runs for three days. Abstain votes have no effect. If the vote exceeds 25% “Continue Mentoring”, the trial remains a trial.
 
 ## Failing
 
