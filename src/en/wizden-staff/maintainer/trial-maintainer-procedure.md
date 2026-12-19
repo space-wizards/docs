@@ -27,7 +27,9 @@ After application review topic is created - its author should request following 
 4. People who are marked in application as the ones who can vouch for applicant
     1. Should leave thair perspective on applicant
 
-The results of these checks should be added to the thread. After collecting it all - author for **application review topic** is expected to add poll for application evaluation. Votes should be non-anonymous, they should provide ability to change votes until votes are closed, votes should be running for one week, and have following options:
+// TODO: ask Crazybrain about workflow automation
+
+The results of these checks should be added to the topic. After collecting it all - author for **application review topic** is expected to add poll for application evaluation. Created poll should be announced explicitly in #staff-announcements. Votes should be non-anonymous, they should provide ability to change votes until votes are closed, votes should be running for one week, and have following options:
 
 * Accept
 * Neutral
@@ -35,19 +37,19 @@ The results of these checks should be added to the thread. After collecting it a
 
 Rules for reading votes are as follows: 
 * If neutral is above 50% of the total, the vote fails.
-*  If decline exceeds 25% of the total, the vote fails.
+* If decline exceeds 25% of the total, the vote fails.
 
 Any maintainer voting to decline should leave a comment or DM to the Content Director explaining why. It does not need to be in-depth but will integrate into failure justification. 
 
 As votes can be changed until closing, Directors can try mediate some solutions with maintainers who voted to decline application, if they would see such intervention needed (Goal of such activity is to find a solution for probable conflicts and problems, that would be fitting for all involved parties).
 
-If a trial candidate is possibly a priority due to applying for an area, in which we lack critical expertise (and is high value/high skill candidate), a second vote is added to the thread as a simple yes/no. If this vote passes, the trial will be placed at the head of the queue and should be considered a priority pick.
+If a trial candidate is possibly a priority due to applying for an area, in which we lack critical expertise (and is high value/high skill candidate), a second vote is added to the topic as a simple yes/no. If this vote passes, the trial will be placed at the head of the queue and should be considered a priority pick.
 
 If a vote fails, justification will be shared with the candidate on their application page, or via DM if the reasoning is sensitive. This feedback should be provided in as positive a way as possible. They may reapply after six months (Content Director have right to change this down to two months, if situation justifies it).
 
 If a vote passes, the candidate is informed and added to the queue of trials.
 
-The thread is then archived and hidden to ensure any sensitive feedback is kept private.
+The topic is then archived and hidden to ensure any sensitive feedback is kept private.
 
 Trials gets picked from list of approved applications as a queue - oldest applied should get picked fist (with exception of priority picks, mentioned above). TODO: VOTE IF PICK OLDEST IS OKAY WITH EVERYONE!!!. Trials gets picked by a volunteering primary and secondary mentor. The primary mentor must match the same specialization as the trial. Any non-trial maintainer can be mentor.
 
