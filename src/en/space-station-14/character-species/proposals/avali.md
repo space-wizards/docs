@@ -1,80 +1,90 @@
-# Avali Species Document
+# Avali: A Bird-Like Playable Species
 
-
-| Designers | Coders | Implemented | GitHub Links |
-|---|---|---|---|
-| NoreUhh | NoreUhh + TBD | :x: No | TBD |
+| Designers | Coders | GitHub Links |
+|---|---|---|
+| NoreUhh | NoreUhh + TBD | TBD/None |
 
 ## Overview
 
-This proposal document aims to cover the Avali as a playable round-start species.
-
-The Avali are a small, bird-like, "silly"- looking alien species. With their four big ears, large feathered arms/wings, and feathered tails, they stand out from other species easily at a glance. While the Avali don't have any unique "abilities", they still have many traits that help them stand out from other species, which leads to unique interactions among players.
+This proposal document aims to cover the Avali as a playable round-start species. The Avali are a small bird species found on many forks of Space Station 14.
 
 ## Background
 
-The Avali is a widespread, round-start species on many downstream forks. As a result, the Avali have become a popular species choice for many players. This has led to repeated discussions about adding them to upstream time and time again.
+The Avali are a widespread, round-start species on many downstream forks. As a result, the Avali have become a popular species choice for many players.
 
-The Avali is available on many popular forks, including Starlight, RMC-14, and Harmony. However, each fork's iteration of Avali can differ slightly from the others. The goal of this document is to incorporate unique additions to Avali across different forks and combine them, and to implement some of our own additions, aiming to strengthen upstream by providing new and interesting player interactions with a new species that players can enjoy thematically.
+The Avali are available on many popular forks, including Starlight, RMC-14, and Harmony. However, each fork's iteration of Avali can differ slightly from the others. The goal of this document is to incorporate unique additions to Avali across different forks and combine them, and to implement some of our own additions, aiming to strengthen upstream by providing new and interesting player interactions with a new species that players can enjoy thematically.
 
-## Features/Design
+Multiple times in the past, Avali have been proposed as a round-start species. However, in those proposals, the Avali were proposed to have over-powered traits and or include features that go against core design principles. For example, previously, Avali were proposed to have less maximum health than other species. This document's iteration of Avali aims to bring Avali upstream while steering clear of violating core design principles.
 
-The Avali stand out as a mostly unique species. While they do share similar "avian" features to the Vox, they differ drastically enough to be a completely separate species from them, especially regarding their mechanics differing vastly from one another.
+## Design Pillars
 
-### Core Visual Elements
+```  "Player Interaction"
+1. Species Enforcing Player Interaction
 
-Avali are fuzzy, bipedal creatures. The main identifying features of Avali are their four giant ears, large feathered wings, and tails. Avali stand digitigrade and communicate with others using their unique squeaky voices. Like other species with tails, they protrude from their jumpsuits/hardsuits, making them easy to identify. The same can be said of their large, winged feathers, which make them hard to miss. Avali are normally small-statured, but the size of their wings and feathers makes them seem larger than they really are, like an animal with a puffy coat of fur.
+Avali as a species should bring some unique features to the table that encourages other players on the station to interact with them in unique ways. These features aren't always connected to specific departments on the station, but the interactions with them should be heavily considered.
 
-### Naming Convention
+> Do: Encourage natural interactions with Avali players with fun or interesting features.
 
-Avali have straightforward naming conventions. Avali most commonly have singular "exotic" names. However, any naming scheme can be applied to their species.
+> Do not: Make interacting with Avali players feel like a chore or "forced".
+```
 
-Some examples of Avali names include: Narodi, Kalomi, Eijuli, Eilan, and Maaka.
+```  "Unique Visuals"
+2. Unique Visuals and Voices
 
-### Features Of The Species
+Avali should be instantly recognizable at a glance with their unique visuals and voices. Their silhouette should be easily distinguishable from other species even when the majority of their character is obscured by clothing/gear.
 
-#### Preference To Cold
+> Do: Give Avali a unique voice that players can identify without visuals.
 
-Due to their origins, the Avali have a naturally lower body temperature compared to other species. In addition to their lower body temperature, Avali have razor sharp claws on their feet. This allows them to gain traction on slippery surfaces such as ice or meat flooring, but does not prevent them from slipping from other sources. 
+> Do not: Give Avali a generic silhouette that can be easily muddied by gear/clothing or mistaken for another species.
+```
 
-#### Unique Bloodstream
+## Game Mechanics & Features
 
-The Avali, like Vox, have anaerobic blood (blue blood). However, unique to Avali, they do not use saline to recover this. Instead, Avali are poisoned by saline and require ammonia as a replacement.
+1. Blue Blood and Saline Interaction
+> Avali, like Vox, have blue blood running through their veins. This means they do not recover blood using saline. In fact, saline is dangerous to them. Instead a replacement chemical is used instead of saline to replenish their blood.
+> (Possibly expanded to Vox)
 
-This creates a new interaction with the medbay on every shift, as chemists are now required to make ammonia to treat Avali patients. It also requires medical doctors and anyone who decides to treat an Avali patient to consider this. This doesn't destroy the use of topicals, however, as blood packs will still heal an Avali's blood loss. Not only does this affect crew-sided gameplay, but it also affects antagonistic gameplay. For example, nuclear operatives will now have to take this into account when their corpsman creates medication. Instead of bringing only saline as a cure-all for blood loss, they will have to potentially make ammonia as well and decide who gets what injection.
+2. Faster Metabolism
+> One of the more unique differences between Avali and other species is the speed of their metabolism. In contrast to Arachnids, their metabolism is slightly faster instead of slightly slower, creating a double-edged sword situation.
+> This also applies to their hunger as well.
 
-#### Faster Metabolism
+3. Hollow Bones
+> Avali, like many bird-like creatures, have hollow bones. This makes them more susceptible to brute damage. More specifically, piercing and blunt damage. It also means Avali tend to weigh less than other species. Similar to Dwarves, Avali will not shatter glass tables when vaulting onto them and can also be dragged more easily.
 
-One of the more unique differences between Avali and other species is the speed of their metabolism. In contrast to Arachnids, their metabolism is slightly faster instead of slightly slower. This creates a "double-edged sword" situation for Avali players and those who interact with them. For example, Avali will now heal faster from injected medicines, meaning they could potentially recover more quickly from a fight than other species. However, this comes with its downsides...
+4. Feather Preening
+> Avali build up preenable feathers over time. Avalis can choose to preen their feathers at any time which will drop a unique feather item. The color of the feather is dependent on the player themselves and the state in which the feather was acquired (combat or voluntary). These feathers can be worn as a cosmetic head item or used as a pen to write documents with. Other players can pluck an Avali's feathers with a short do-after.
 
-Avali are more susceptible to poisoning, as any injected poison is metabolized faster than in the average species. Not only are poisons faster acting on Avali, but overdoses can easily be more lethal. Beneficial chemicals such as Hyperzine/Stimulants will be less effective in Avali patients, as they only produce effects while the user is metabolizing those reagents. The faster a stimulant metabolizes, the less "effective time" the user gets from those chemicals.
+> When struck in combat, whether it be getting shot, stabbed, bludgeoned, or burnt, the Avali can lose a feather or two. It is not guaranteed, but it is highly likely that during a scuffle with someone, the Avali will emit an audible "squawk" in pain, indicating that they have dropped a feather on the ground.
 
-When treating Avali patients, medical staff should account for Avali's faster metabolism, as they currently do for Arachnids.
+> When an Avali loses a feather, whether that be through preening or through combat, the Avali will gain a VERY BRIEF burst of movement speed.
 
-#### Hollow Bones
+## Game Design Rationale
 
-Avali, like many bird-like creatures, have hollow bones. This makes them slightly more susceptible to brute damage. More specifically, piercing and blunt damage. It also means Avali tend to weigh less than other species. Similar to Dwarves, Avali will not shatter glass tables when vaulting onto them and can also be dragged more easily.
+### Player/Departmental Interaction
+Feather preening is a feature of Avali that encourages players to interact with one another and gives players a little bit of agency. When playing as an Avali, you have the choice to preen your feathers, which means you are actively making a choice to either have a fun roleplay interaction with another player, or to have a slight boost in survivability for yourself. For example, you can choose to preen your feathers to get somewhere slightly faster, or to give another crewmember a writing utensil/fun cosmetic item. If you choose not to do either, then there is a very slight possibility that the brief movement speed buff could save your life if you find yourself in danger.
 
-Just like Dwarves, this creates a new antagonist and crew-sided interaction. Being easier to drag means Avali could be kidnapped more easily, or potentially saved by a passerby, due to their lighter weight.
+One thing to consider with security is that feathers can be used as a DNA marker. Leaving behind feathers at a crime scene could potentially be the reason for one's arrest if they are not careful.
 
-#### Feather Preening
+The Avali having a slightly faster metabolism, creates some interesting interactions with both the service and medical department, as well as combat. There are upsides and downsides to this faster metabolism. For example, in terms of survivability, you will be able to process chemicals faster than other species, meaning you can heal damage quicker. This comes with the caveat of potentially being poisoned faster, giving you less time to react. Stimulants in your blood stream, like hyperzine, will also be less effective than other species since you process them faster without any benefit. We see a similar interaction with Arachnid characters benefiting from their slower metabolism speed with stimulants leading to longer presence in blood.
 
-The Avali have a bountiful amount of feathers across their body. This comes to relevance in different scenarios through either combat, detective work, or just as a cosmetic.
+Since Avali have a faster metabolism, this also means they need to eat more food, resulting in more trips to the kitchen.
 
-When struck in combat with a brute weapon, whether it be getting shot, stabbed, or bludgeoned, the Avali can lose a feather or two. It is not guaranteed, but it is highly likely that during a scuffle with another player, the Avali will emit an audible "squawk" in pain, indicating that they have dropped a feather on the ground. The color of the feather is dependent on the player themselves. These feathers can come into play during detective work, whether it be helping support/corroborate a story or it being used to frame someone else for a supposed "assault". These feathers leave DNA evidence when scanned, which can easily connect the feather to its owner. If not used in detective work, they can be worn as a cosmetic item, similar to the hair flower and other such cosmetics.
+When it comes to the medical department, every shift will require a new chemical to be made alongside the normally made ones. It's important for medical staff to note what species a player is when being treated so that they know whether to use saline or the new replacement chemical for it. With the faster metabolism, overdoses can be more fatal, which means medical staff will want to pay more close attention to what they are injecting into their patients.
 
-When it comes to detective/security work, dropped feathers can either help confirm you are innocent or potentially serve as a piece of evidence and help prove you are guilty of a crime. If you are an antagonist that has recently gotten into a fight, it can be quite important to ensure you leave behind no evidence, lest you want security to use it against you.
+Avali have unique silhouettes, which makes them easily distinguishable from other crew mates at a glance, even if they are wearing lots of gear or clothing. Their voices are also very recognizable and easily distinct from other species' voices.
 
-Avali players can also choose to preen themselves every few minutes, allowing them to pluck off a feather from their body for them to use. This helps to ensure that finding feathers isn't always a guaranteed connection in crimes and allows for some wiggle room with sec.
+## Playtesting 
 
-# Technical Considerations
+This feature would have to be implemented on an experimental branch. This allows players to create their own Avali characters so that they can test them round-start. This would require some full rounds being played with feedback requests from players to gauge how interested they are with the feature.
 
-There are some considerations to keep in mind when importing Avali from downstream.
+There are some uncertainties and concerns to keep in mind when implementing this playtest.
+> Which version of downstream sprites should be used? Should new ones be created? Will they properly reflect the "smol" bird feeling?
+> When porting from downstream, do new displacement maps need to be made?
 
-#### Licensing
+> How much will the increased vulnerability to brute damage affect combat? The increased metabolism speed?
 
-When porting Avali from downstream forks, licensing, permissions, and attributions must be considered.
+> Fine-tuning feather preening to not be over-powered but also not lack-luster.
 
-Issues with permissions, attributions, and licensing are highly unlikely to arise during the actual implementation of the species. Code owners and asset owners will be contacted regarding their current downstream implementations and the request to move them upstream.
+> Will players actually choose to play Avali because they are fun? 
 
-Features not shown from downstream can be implemented easily and should cause no performance or moderation/admin issues.
+
