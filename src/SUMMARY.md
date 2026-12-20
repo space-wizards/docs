@@ -3,8 +3,8 @@ Space Wizards Development Wiki
 
 [The Robust Book](index.md)
 
-Meta
-====
+About This Book
+===============
 
 ----------------------
 - [Guide to Editing Docs](en/meta/guide-to-editing-docs.md)
@@ -20,7 +20,6 @@ General Development
   - [How do I code?](en/general-development/setup/howdoicode.md)
   - [Setting up a Development Environment](en/general-development/setup/setting-up-a-development-environment.md)
   - [Git for the SS14 Developer](en/general-development/setup/git-for-the-ss14-developer.md)
-  - [Server Hosting Tutorial](en/general-development/setup/server-hosting-tutorial.md)
 - [Codebase Info](en/general-development/codebase-info.md)
   - [Conventions](en/general-development/codebase-info/conventions.md)
   - [Pull Request Guidelines](en/general-development/codebase-info/pull-request-guidelines.md)
@@ -36,13 +35,7 @@ General Development
   - [Config File Reference](en/general-development/tips/config-file-reference.md)
   - [YAML Crash Course](en/general-development/tips/yaml-crash-course.md)
   - [Forking Tips](en/general-development/tips/forking.md)
-- [Feature Proposals](en/general-development/feature-proposals.md)
-  - [Feature Proposal Template](en/templates/proposal.md)
-  - [Expected Team Decorum & Usage](en/general-development/feature-proposals/expected-feature-proposal-decorum.md)
-- [Work Groups](en/general-development/work-groups.md)
-- [Game Area Design Documents](en/general-development/game-area-design-doc.md)
 - [Contributing Translations](en/general-development/contributing-translations.md)
-- [Github Moderation Guidelines](en/general-development/github-moderation-guidelines.md)
 
 SS14 By Example
 ===============
@@ -53,12 +46,14 @@ SS14 By Example
 - [Adding a Simple Bikehorn](en/ss14-by-example/adding-a-simple-bikehorn.md)
 - [Making a Sprite Dynamic](en/ss14-by-example/making-a-sprite-dynamic.md)
   - [Porting Appearance Visualizers](en/ss14-by-example/making-a-sprite-dynamic/porting-appearance-visualizers.md)
+- [YAML Inheritance Guide](en/ss14-by-example/yaml-inheritance-guide.md)
 - [Basic Networking and You](en/ss14-by-example/basic-networking-and-you.md)
 - [Guide to Prediction](en/ss14-by-example/prediction-guide.md)
 - [Fluent and Localization](en/ss14-by-example/fluent-and-localization.md)
 - [UI and You](en/ss14-by-example/ui-and-you.md)
   - [UI Cookbook](en/ss14-by-example/ui-and-you/ui-cookbook.md)
 - [UI Survival Guide](en/ss14-by-example/ui-survival-guide.md)
+- [Your First Integration Test](en/ss14-by-example/your-first-integration-test.md)
 - [Converting Oldbody to Nubody](en/ss14-by-example/converting-oldbody-to-nubody.md)
 
 Robust Toolbox
@@ -95,9 +90,11 @@ Robust Toolbox
 - [IoC](en/robust-toolbox/ioc.md)
 - [Rendering]()
   - [Lighting and FoV](en/robust-toolbox/rendering/lighting-and-fov.md)
+  - [Planet lighting](en/space-station-14/core-tech/planet.md)
   - [Shaders](en/robust-toolbox/rendering/shaders.md)
   - [Sprites and Icons](en/robust-toolbox/rendering/sprites-and-icons.md)
 - [Serialization](en/robust-toolbox/serialization.md)
+- [Partial Prototypes](en/robust-toolbox/partial-prototypes.md)
 - [Sandboxing](en/robust-toolbox/sandboxing.md)
 - [Content Manifests](en/robust-toolbox/content-manifests.md)
 - [User Data Directory](en/robust-toolbox/user-data-directory.md)
@@ -115,9 +112,12 @@ Space Station 14
 ================
 
 ----------------------
-
-- [Core Design](en/space-station-14/core-design.md)
-  - [Design Principles](en/space-station-14/core-design/design-principles.md)
+- [Design]()
+  - [Feature Proposals](en/general-development/feature-proposals.md)
+    - [Feature Proposal Template](en/templates/proposal.md)
+  - [Core Design](en/space-station-14/core-design.md)
+    - [Design Principles](en/space-station-14/core-design/design-principles.md)
+  - [Game Area Design Documents](en/general-development/game-area-design-doc.md)
 
 - [Core Tech]()
 	- [PR Guidelines]()
@@ -302,6 +302,7 @@ Server Hosting
 
 ----------------------
 
+- [Server Hosting Tutorial](en/general-development/setup/server-hosting-tutorial.md)
 - [Port Forwarding](en/server-hosting/port-forwarding.md)
 - [Server Replay Recording](en/server-hosting/server-replay-recording.md)
 - [Setting up Robust.Cdn](en/server-hosting/setting-up-robust-cdn.md)
@@ -363,7 +364,9 @@ Staff
 ==============
 
 ----------------------
-- [Project Manager](en/wizden-staff/projectmanager.md)
+- [Space Wizards Role Hierarchy](en/wizden-staff/space-wizards-role-hierarchy.md)
+  - [Development](en/wizden-staff/space-wizards-role-hierarchy/development.md)
+  - [Operations](en/wizden-staff/space-wizards-role-hierarchy/operations.md)
 - [Maintainer](en/wizden-staff/maintainer.md)
   - [Adding New Maintainers](en/wizden-staff/maintainer/adding-new-maintainers.md)
   - [Changing Maintainer Policy](en/wizden-staff/maintainer/changing-maintainer-policy.md)
@@ -372,7 +375,7 @@ Staff
   - [Workgroup Policy](en/wizden-staff/maintainer/maintainer-workgroup-policy.md)
   - [Codeowners Policy](en/wizden-staff/maintainer/codeowners-policy.md)
   - [Content PR Review Procedure](en/wizden-staff/maintainer/content-review-procedure.md)
-  - [Docs PR Review Procedure](en/wizden-staff/maintainer/doc-review-procedure.md)
+  - [Design Docs Procedure](en/wizden-staff/maintainer/design-doc-procedure.md)
   - [Review Whitelist](en/wizden-staff/maintainer/review-whitelist.md)
   - [Hotfix Procedure](en/wizden-staff/maintainer/hotfix-procedure.md)
   - [Triage Procedure](en/wizden-staff/maintainer/triage-procedure.md)
@@ -382,17 +385,27 @@ Staff
   - [Moderation Policy](en/wizden-staff/moderator/moderation-policy.md)
   - [New Moderator Guide](en/wizden-staff/moderator/new-mod-guide.md)
   - [Discord Appeals](en/wizden-staff/moderator/appeals.md)
-- [Space Wizards Role Hierarchy](en/wizden-staff/space-wizards-role-hierarchy.md)
+  - [Github Moderation Guidelines](en/general-development/github-moderation-guidelines.md)
+- [Director Responsibilities & Procedures](en/wizden-staff/director-responsibilities-and-procedures.md)
 - [Space Wizards Maintainer List](en/wizden-staff/space-wizards-maintainer-list.md)
 - [Staff Policy](en/wizden-staff/staff-policy.md)
-- [Staff Conflict Resolution](en/wizden-staff/staff-conflict-resolution.md)
-- [Internal Affairs Team](en/wizden-staff/internal-affairs-team.md)
 
 Maintainer Meetings
 ==============
 
 ----------------------
-
+- [2026-11-21](en/maintainer-meetings/maintainer-meeting-2026-11-21.md)
+- [2026-10-24](en/maintainer-meetings/maintainer-meeting-2026-10-24.md)
+- [2026-09-26](en/maintainer-meetings/maintainer-meeting-2026-09-26.md)
+- [2026-08-22](en/maintainer-meetings/maintainer-meeting-2026-08-22.md)
+- [2026-07-25](en/maintainer-meetings/maintainer-meeting-2026-07-25.md)
+- [2026-06-27](en/maintainer-meetings/maintainer-meeting-2026-06-27.md)
+- [2026-05-23](en/maintainer-meetings/maintainer-meeting-2026-05-23.md)
+- [2026-04-25](en/maintainer-meetings/maintainer-meeting-2026-04-25.md)
+- [2026-04-11](en/maintainer-meetings/maintainer-meeting-2026-04-11.md)
+- [2026-03-28](en/maintainer-meetings/maintainer-meeting-2026-03-28.md)
+- [2026-03-14](en/maintainer-meetings/maintainer-meeting-2026-03-14.md)
+- [2026-02-28](en/maintainer-meetings/maintainer-meeting-2026-02-28.md)
 - [2026-01-31](en/maintainer-meetings/maintainer-meeting-2026-01-31.md)
 - [2026-01-17](en/maintainer-meetings/maintainer-meeting-2026-01-17.md)
 - [2026-01-03](en/maintainer-meetings/maintainer-meeting-2026-01-03.md)

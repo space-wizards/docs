@@ -2,6 +2,14 @@
 
 Hosting a local sandbox server for playing around is easy, but setting up a large production server supporting hundreds of players is a bit harder. This guide is organized into "levels" corresponding to difficulty.
 
+## Hosting Providers
+
+There are several hosting providers that offer Space Station 14 Servers. We do not recommend using paid providers. Most if not all paid providers have general installations that do not fit the wide codebase ecosystem Space Station 14 has.
+
+If you do not wish to include custom content and do not want to setup a server yourself, you can use [Aquapede](https://aquapede.iterator.systems/server) as a way for you and your friends to play on for free. Aquapede is not affiliated with Wizard's Den, but has been tailored specifically to fit Space Station 14.
+
+Regardless of provider, Wizard's Den cannot offer support when hosting providers are used and in most cases it's easier to port forward a server yourself.
+
 ## Level 0: Local Sandbox Server
 
 ```admonish danger title="Pre-Packaged server builds should not be used for custom content"
@@ -361,20 +369,6 @@ People aren't able to connect to your server OR you get the following error in y
 ```
 
 This means your server is not accessible from the outside internet. Make sure you have followed the guide to [Port Forwarding](../../server-hosting/port-forwarding.md).
-
-### Auth/hub country internet blocking
-
-Some countries (e.g. Russia) currently have internet blocks active that may interfere with your server's ability to connect to hub services. If this is a problem for you, you can attempt to set the following config properties to use fallback services:
-
-```toml
-[auth]
-server = "https://auth.fallback.spacestation14.com/"
-
-[hub]
-hub_urls = "https://hub.fallback.spacestation14.com/"
-```
-
-These configurations do not affect players, the launcher and game client use fallbacks wherever possible by default.
 
 ### SS14.Watchdog
 

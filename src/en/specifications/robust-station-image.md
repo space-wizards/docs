@@ -15,7 +15,7 @@ Key | Meaning
 `version` | A simple integer corresponding to the RSI format version. This can be used to identify what version an RSI is and allow the implementation to correctly enable backwards compatibility modes when needed.
 `size` | The dimensions of the sprites inside the RSI, stored as an associative list of `{x: ?, y: ?}`. This is _not_ the size of the PNG files that store the sprite sheet. It is used to correctly crop the individual sprites out of the sprite sheet files.
 `states` | A list of _states_ that store the actual meat of the RSI, see below.
-`license` | Required. A valid [SPDX License Identifier](https://spdx.org/licenses/) applying to this work.
+`license` | Required. A valid [SPDX License Identifier](https://spdx.org/licenses/) applying to this work. If a license does not have a valid SPDX identifier, Custom may be used but a link to the license should be provided in the copyright field.
 `copyright` | Required. Other arbitrary copyright info such as name, source, ...
 `load` | Special loading parameters that will change how the sprites are interpreted by the engine.
 `metaAtlas` | Boolean that indicates whether the sprite is added together to a larger atlas at load. Enabled by default, this should be disabled for large, rare RSIs.

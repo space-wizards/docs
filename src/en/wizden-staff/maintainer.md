@@ -6,26 +6,4 @@ This section contains information on Maintainer and PR-Review Policies, **as it 
 
 A maintainer is a member of staff who is given authority and trust to review and merge PRs. All maintainers, regardless of specialization, are expected to follow the Maintainer Policy.
 
-### SS14 Maintainer
-
-An SS14 maintainer maintains the content side of Space Station 14. This includes the docs repo and the content repo. 
-
-### Documaintainer
-
-A documaintainer is an SS14 maintainer who only has maintainer powers for the docs repository. Within the docs repository, they have the same power and authority as an SS14 maintainer.
-
-### Head Mapper
-
-A head mapper is an SS14 Maintainer who has exclusive power over content PRs with map changes and additions. These maintainers are expected to ensure mapping standards are met, and their approval is required for any PRs that make mapping changes.
-
-### Art Lead
-
-An art lead is an SS14 maintainer who has exclusive power over content PRs with sprite changes and additions. These maintainers are expected to ensure the game maintains its art style, and their approval is required for any PRs that make significant changes to existing sprites or add new sprites.
-
-### UI Lead
-
-A UI lead is an SS14 maintainer who has exclusive power over content PRs with UI changes and additions. These maintainers are expected to ensure the game retains usable, aesthetically pleasing UIs which fit the game's art style. 
-
-### Robust Toolbox Maintainer
-
-A Robust Toolbox maintainer is a maintainer for the game's engine, Robust Toolbox. These are the only maintainers who have merge powers for the engine. 
+You can find more descriptions of the Maintainer team and its roles in the [Development page](space-wizards-role-hierarchy/development.md) of the Role Hierarchy. 
