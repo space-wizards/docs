@@ -7,7 +7,7 @@
 
 ## Overview & Design Philosophy
 
-The Cosmic Cult is new spin on the "Cult" antagonist formulae, functioning as a team-based Stealth Conversion Antagonist.
+The Cosmic Cult is a new spin on the "Cult" antagonist formulae, functioning as a team-based Stealth Conversion Antagonist.
 
 The design philosophy for Cosmic Cult is designed to encourage and reward teamwork, as well as passively dis-incentivizing the Cult from excessively exercising harmful action towards the crew. In addition, players must be able to make individualistic mistakes without compromising the playability of the round or gamemode for the rest of the participants.
 
