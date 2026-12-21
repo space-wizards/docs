@@ -40,13 +40,14 @@ This poll MUST be:
 
 TEMPLATE FOR VOTES (MAKE SURE TO PUT PROPER CLOSED DATE AND ENSURE VOTERS GROUP IS PROPER!)
 
+```
 [poll type=regular results=always public=true chartType=bar groups=maintainers close=2026-12-26T21:00:00.000Z]
 # Do we accept this trial maintainer application?
 * Accept
 * Neutral
 * Decline
 [/poll]
-
+```
 
 * If Neutral is above 50% of the total, the vote MUST be counted as failed.
 * If Decline exceeds 25% of the total, the vote MUST be counted as failed.
@@ -98,12 +99,14 @@ Once the primary mentor feels that the trial is ready to graduate, they MUST con
 
 TEMPLATE FOR VOTES (MAKE SURE TO PUT PROPER CLOSED DATE AND ENSURE VOTERS GROUP IS PROPER!)
 
+```
 [poll type=regular results=always public=false chartType=bar groups=maintainers close=2026-12-26T21:00:00.000Z]
 # Do we graduate trial maintainer?
 * Graduate
 * Continue Mentoring
 * Abstain
 [/poll]
+```
 
 The vote MUST run for three days. Abstain votes have no effect.
 
