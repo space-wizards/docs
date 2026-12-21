@@ -38,6 +38,16 @@ This poll MUST be:
     * Neutral
     * Decline
 
+TEMPLATE FOR VOTES (MAKE SURE TO PUT PROPER CLOSED DATE AND ENSURE VOTERS GROUP IS PROPER!)
+
+[poll type=regular results=always public=true chartType=bar groups=maintainers close=2026-12-26T21:00:00.000Z]
+# Do we accept this trial maintainer application?
+* Accept
+* Neutral
+* Decline
+[/poll]
+
+
 * If Neutral is above 50% of the total, the vote MUST be counted as failed.
 * If Decline exceeds 25% of the total, the vote MUST be counted as failed.
 
@@ -70,7 +80,7 @@ Upon onboarding a Trial Maintainer, a private mentoring thread under the `#maint
 
 As soon as possible, one or both mentors MUST hold a VC or real-time chat with the new trial to directly demonstrate the process of reviewing and merging a PR. This is also the correct time to go over the provided documentation and ensure the trial is familiar with where to look for information.
 
-At least once every week, the mentors MUST evaluate GitHub reviews made by a trial, providing both guidance on the quality of the review and merging the PR if applicable. This does not require the mentor to fully review the PR themselves. This evaluation is intended to check overall trial progress, highlight problems, and determine whether there are any issues with code comprehension or design knowledge. The primary mentor is expected to perform the bulk of the work, with the secondary briefly double-checking and agreeing. Mentors MUST settle disagreements in the mentors private thread - https://discord.com/channels/310555209753690112/1525962578826891394.
+At least once every week, the mentors MUST evaluate GitHub reviews made by a trial, providing both guidance on the quality of the review and merging the PR if applicable. This does not require the mentor to fully review the PR themselves. This evaluation is intended to check overall trial progress, highlight problems, and determine whether there are any issues with code comprehension or design knowledge. The primary mentor is expected to perform the bulk of the work, with the secondary briefly double-checking and agreeing. Mentors MUST settle disagreements in the mentors private thread - 'Mentors Even More Secret Room'.
 
 If there are areas of weakness, the mentors SHOULD hold voice or active conversations in the mentoring thread with the trial and provide guidance.
 
@@ -85,6 +95,15 @@ Once the primary mentor feels that the trial is ready to graduate, they MUST con
 * Graduate
 * Continue Mentoring
 * Abstain
+
+TEMPLATE FOR VOTES (MAKE SURE TO PUT PROPER CLOSED DATE AND ENSURE VOTERS GROUP IS PROPER!)
+
+[poll type=regular results=always public=false chartType=bar groups=maintainers close=2026-12-26T21:00:00.000Z]
+# Do we graduate trial maintainer?
+* Graduate
+* Continue Mentoring
+* Abstain
+[/poll]
 
 The vote MUST run for three days. Abstain votes have no effect.
 
