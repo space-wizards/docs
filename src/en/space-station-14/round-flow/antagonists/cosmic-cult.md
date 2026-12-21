@@ -7,9 +7,9 @@
 
 ## Overview & Design Philosophy
 
-The Cosmic Cult is new spin on "Cult" antagonist formulae, functioning as a team-based Stealth Conversion Antagonist.
+The Cosmic Cult is new spin on the "Cult" antagonist formulae, functioning as a team-based Stealth Conversion Antagonist.
 
-Design philosophy for Cosmic Cult is designed to encourage and reward teamwork, as well as passively dis-incentivizing the Cult from excessively exercising harmful action towards the crew. In addition, players must be able to make individualistic mistakes without compromising the playability of the round or gamemode for the rest of the participants.
+The design philosophy for Cosmic Cult is designed to encourage and reward teamwork, as well as passively dis-incentivizing the Cult from excessively exercising harmful action towards the crew. In addition, players must be able to make individualistic mistakes without compromising the playability of the round or gamemode for the rest of the participants.
 
 ## Story Theming & Thematic Rules
 
@@ -19,7 +19,7 @@ Design philosophy for Cosmic Cult is designed to encourage and reward teamwork, 
 
 * Never try to explain/reveal what the driving force behind the Cosmic Cult is. Explaining this would violate the lovecraftian mystique - some questions simply must never have an answer!
 * Further expanding upon Rule 1, Cosmic Cult must not be granulated down into hard logic (e.g. explaining/asserting the exact material composition/makeup of Malign Floors.)
-* Utilize the theming keywords `Vacuous`, `Entropic`,  `Astral`, or`Malign` in a player-facing way. Cosmic Cult utilizes keywording to passively teach players what items, entities, or objects "belong" to Cosmic Cult.
+* Utilize the theming keywords `Vacuous`, `Entropic`,  `Astral`, or `Malign` in a player-facing way. Cosmic Cult utilizes keywording to passively teach players what items, entities, or objects "belong" to Cosmic Cult.
 * Non-cult players may not ever gain use of Cosmic Cult items or objects that are able to cause harm to others or be overtly beneficial for the crew. Only explicitly "Harmless" Cosmic Cult objects may come into possession of the crew.
 * Utilize or reference the Cosmic Cult's narrative flavorings (e.g. "The curtains must fall".)
 
