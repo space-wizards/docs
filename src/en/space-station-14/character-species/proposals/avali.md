@@ -27,7 +27,7 @@ The spriting of the species varies from fork to fork and they can vary somewhat 
 
 <img width="361" height="361" alt="DeltaV_Avali_Turnaround" src="https://github.com/user-attachments/assets/bbbecd3e-a11b-4d18-9e7a-5fd10480f4db" /> 
 
-The first example is spriting done on Starlight, using a more "digitigrade" style. On Starlight, hand-made spriting exists for most hardsuits in the game, excluding a few outliers. This also includes displacement mapping for clothing. The second image is spriting done on Delta-V, which uses a bipedal style. Unfortunately on most forks that use the bipedal version, they have zero displacement mapping or custom hardsuit sprites making clothing not fit them very well. A lacking element in most forks is the correct size of spriting. Most forks make their Avali "too big".
+The first example is spriting done on Starlight, using a more "digitigrade" style. On Starlight, hand-made spriting exists for most hardsuits in the game, excluding a few outliers. This also includes displacement mapping for clothing. The second image is spriting done on Delta-V, which uses a bipedal style. Unfortunately on most forks that use the bipedal version, they have zero displacement mapping or custom hardsuit sprites making clothing not fit them very well. A lacking element in most forks is the correct size of spriting, resulting in most forks making their Avali "too big". This is usually due to reliance on sprite scaling and mixels.
 
 ## Design Pillars
 
@@ -102,7 +102,7 @@ This feature would have to be implemented on an experimental branch. This allows
 
 There are some uncertainties and concerns to keep in mind when implementing this playtest.
 > Which version of downstream sprites should be used? Should new ones be created? Will they properly reflect the "smol" bird feeling?
-> When porting from downstream, do new displacement maps need to be made?
+> When porting from downstream, do new displacement maps need to be made? Will issues arise when resizing their sprites?
 
 > How much will the increased vulnerability to brute damage affect combat? The increased metabolism speed?
 
@@ -110,4 +110,4 @@ There are some uncertainties and concerns to keep in mind when implementing this
 
 > Will players actually choose to play Avali because they are fun? 
 
-
+> If required, what do we change the namem of the species to? Resomi? Something else? (Probably something else).
