@@ -20,12 +20,12 @@ Multiple times in the past, Avali have been proposed as a round-start species. H
 ### Spriting
 
 
-The spriting of the species varies from fork to fork and they can vary somewhat drastically. Here are two similar examples from existing downstream forks, (please forgive me for the gifs being slightly out of sync, it upsets me greatly).
+The spriting of the species varies from fork to fork and they can vary somewhat drastically. Here are two similar examples from existing downstream forks.
 
-<img width="359" height="361" alt="SL_Avali_Turnaround3" src="https://github.com/user-attachments/assets/3a7287a3-c856-4f61-b4cc-edb3035f0a46" /> 
+<img width="359" height="361" alt="slowedSL" src="https://github.com/user-attachments/assets/2e96a067-322a-42e0-9d12-e16b53df2ad6" />
 
+<img width="361" height="361" alt="slowedDV" src="https://github.com/user-attachments/assets/947b37ee-ae9b-41f6-8569-bfcda92cd6c3" />
 
-<img width="361" height="361" alt="DeltaV_Avali_Turnaround" src="https://github.com/user-attachments/assets/bbbecd3e-a11b-4d18-9e7a-5fd10480f4db" /> 
 
 The first example is spriting done on Starlight, using a more "digitigrade" style. On Starlight, hand-made spriting exists for most hardsuits in the game, excluding a few outliers. This also includes displacement mapping for clothing. The second image is spriting done on Delta-V, which uses a bipedal style. Unfortunately on most forks that use the bipedal version, they have zero displacement mapping or custom hardsuit sprites making clothing not fit them very well. A lacking element in most forks is the correct size of spriting, resulting in most forks making their Avali "too big". This is usually due to reliance on sprite scaling and mixels.
 
