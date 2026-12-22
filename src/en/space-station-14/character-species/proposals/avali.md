@@ -16,6 +16,13 @@ The Avali are available on many popular forks, including Starlight, RMC-14, and 
 
 Multiple times in the past, Avali have been proposed as a round-start species. However, in those proposals, the Avali were proposed to have over-powered traits and or include features that go against core design principles. For example, previously, Avali were proposed to have less maximum health than other species. This document's iteration of Avali aims to bring Avali upstream while steering clear of violating core design principles.
 
+The spriting of the species varies from fork to fork and they can vary somewhat drastically. Here are two similar examples from existing downstream forks.
+
+<img width="359" height="361" alt="SL_Avali_Turnaround3" src="https://github.com/user-attachments/assets/3a7287a3-c856-4f61-b4cc-edb3035f0a46" />
+<img width="361" height="361" alt="DeltaV_Avali_Turnaround" src="https://github.com/user-attachments/assets/bbbecd3e-a11b-4d18-9e7a-5fd10480f4db" />
+
+
+
 ## Design Pillars
 
 ```  "Player Interaction"
@@ -40,8 +47,8 @@ Avali should be instantly recognizable at a glance with their unique visuals and
 
 ## Game Mechanics & Features
 
-1. Blue Blood and Saline Interaction
-> Avali, like Vox, have blue blood running through their veins. This means they do not recover blood using saline. In fact, saline is dangerous to them. Instead a replacement chemical is used instead of saline to replenish their blood.
+1. Ammonia Blood and Saline Interaction
+> Avali, like Vox, have ammonia blood running through their veins. This means they do not recover blood using saline. In fact, saline is dangerous to them. Instead a replacement chemical is used instead of saline to replenish their blood.
 > (Possibly expanded to Vox)
 
 2. Faster Metabolism
