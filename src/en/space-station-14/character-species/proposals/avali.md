@@ -19,12 +19,11 @@ Multiple times in the past, Avali have been proposed as a round-start species. H
 The spriting of the species varies from fork to fork and they can vary somewhat drastically. Here are two similar examples from existing downstream forks.
 
 <img width="359" height="361" alt="SL_Avali_Turnaround3" src="https://github.com/user-attachments/assets/3a7287a3-c856-4f61-b4cc-edb3035f0a46" /> 
-> "Digi Styled" spriting from Starlight
+
 
 <img width="361" height="361" alt="DeltaV_Avali_Turnaround" src="https://github.com/user-attachments/assets/bbbecd3e-a11b-4d18-9e7a-5fd10480f4db" /> 
-> Bipedal spriting from Delta-V and other forks
 
-
+The first example is spriting done on Starlight, using a more "digitigrade" style. On Starlight, hand-made spriting exists for most hardsuits in the game, excluding a few outliers. This also includes displacement mapping for clothing. The second image is spriting done on Delta-V, which uses a bipedal style. Unfortunately on most forks that use the bipedal version, they have zero displacement mapping or custom hardsuit sprites making clothing not fit them very well.
 
 ## Design Pillars
 
