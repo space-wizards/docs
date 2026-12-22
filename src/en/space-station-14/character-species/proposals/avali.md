@@ -110,4 +110,4 @@ There are some uncertainties and concerns to keep in mind when implementing this
 
 > Will players actually choose to play Avali because they are fun? 
 
-> If required, what do we change the namem of the species to? Resomi? Something else? (Probably something else).
+> If required, what do we change the name of the species to? Resomi? Something else? (Probably something else. I like the idea of having plume incorporated into the name).
