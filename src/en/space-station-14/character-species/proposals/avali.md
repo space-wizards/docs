@@ -18,8 +18,11 @@ Multiple times in the past, Avali have been proposed as a round-start species. H
 
 The spriting of the species varies from fork to fork and they can vary somewhat drastically. Here are two similar examples from existing downstream forks.
 
-<img width="359" height="361" alt="SL_Avali_Turnaround3" src="https://github.com/user-attachments/assets/3a7287a3-c856-4f61-b4cc-edb3035f0a46" />
-<img width="361" height="361" alt="DeltaV_Avali_Turnaround" src="https://github.com/user-attachments/assets/bbbecd3e-a11b-4d18-9e7a-5fd10480f4db" />
+<img width="359" height="361" alt="SL_Avali_Turnaround3" src="https://github.com/user-attachments/assets/3a7287a3-c856-4f61-b4cc-edb3035f0a46" /> 
+> "Digi Styled" spriting from Starlight
+
+<img width="361" height="361" alt="DeltaV_Avali_Turnaround" src="https://github.com/user-attachments/assets/bbbecd3e-a11b-4d18-9e7a-5fd10480f4db" /> 
+> Bipedal spriting from Delta-V and other forks
 
 
 
