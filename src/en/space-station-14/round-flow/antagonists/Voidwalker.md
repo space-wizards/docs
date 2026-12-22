@@ -1,0 +1,111 @@
+# Voidwalker
+
+| Designers  | Implemented            | GitHub Links                                                 |
+|------------|------------------------|--------------------------------------------------------------|
+| Toast | No | TBD |
+
+## Overview
+
+Voidwalkers are a new midround antagonist that focus's on kidnapping and cursing members of the crew, they are extremely strong and versatile
+in space however they are very weak when on station. The Voidwalker can phase through non-shocked windows and has other tools to spy on the crew. Crewmembers they kidnapped turn into voidlike versions of themselves,
+this comes with heavy debuffs for them.
+
+## Backround
+
+A midround antagonist from TG station (and probably others, but this is the version im taking ideas from).
+
+Currently on upstream, space is never really "dangerous", unless you randomly find a space dragon or ninja, the most
+dangerous thing in space is meteors and space ticks, the voidwalker fixes that, it consistantly hunts the outermost parts of the station
+hunting for crewmembers to kidnap.
+
+## Design Pillars
+
+### Strong but counterable
+
+The voidwalker should thrive in space combat, they should naturally have an advantage in space enviornments, however 
+they should be able to be countered when faced with a security officer in the station, which encourages the player playing the 
+voidwalker to take calculated tactical risks to kidnap targets.
+
+
+### Ambush predator
+
+Using the voidwalkers abilities, it should be relatively easy to subdue and kidnap alone targets, and it should struggle against groups of foes, 
+
+It should largely have abilities that only target 1 person
+
+### No killing
+
+The voidwalker shouldn't ever be killing people, they should only be focused on kidnapping and terrorizing the crew.
+
+## Game mechanics
+
+### Voidwalker Physiology
+
+The voidwalker has an attribute that gives it's material body special properties, such as
+
+- Regeneration in space
+
+- Freely move through glass and grilles aslong as they are not shocked
+
+### Special abilities
+
+The voidwalker comes with a couple innate abilities to help them.
+
+- Unsettle: When a crewmember is in your line of sight, after a do-after they will be stuns and slows an opponent temporarily.
+- Cosmic Dash: Be able to dash quickly in space, useful for escapes 
+- Space Camouflage: Whenever you're in space, you're invisible and can move freely, if you are hit or hit something, you will be revealed for a bit
+- Wall conversion: This ability can be used on any non-reinforced wall, and will convert it into void windows which you can walk through, useful for getting into the inner parts of the station
+- As a space-borne creature, you have no use for speech. You may however communicate with your targets telepathically.
+
+### Voided trauma (curse)
+
+People who have been kidnapped by the voidwalker will get cursed by it, the curse is heavily detrimental. (A voidwalker cannot kidnap someone twice unless they get cured)
+
+Effects:
+
+- A single hit will force them to sleep for a period of time.
+- The target is pacified
+- Fragile, takes more damage
+- The target has a unique accent that is hard to understand
+- The voided trauma can be cured by science
+
+### Loot
+
+Successfully killing the voidwalker will drop the **Cosmic Skull**, which upon a do-after will grant the user a more stable varient of the Voided trauma
+
+### Stable voided
+The variant of Voided trauma given by gazing into the cosmic skull
+
+- You are still fragile to damage
+- You gain barotrauma (pressure) immunity
+- You are able to pass through (Unshocked) windows
+
+## Game Design Rationale
+
+Adding a new midround antagonist focused on disrupting the crew rather then murderboning is very unique I think.
+The crew can have fun with the Voidwalker as they have to really think and work together to combat it, like shocking outside windows to prevent
+it's entry, or sticking together in groups to be able to fight the Voidwalker together.
+
+And since the Voidwalker can actually harm the station in a pretty valuble way, rendering crewmates very weak, security actually has an incentive to hunt
+the Voidwalker down.
+
+I think all of the Voidwalkers abilities play into the "ambush predator" goal for the antagonist, as none of them are geared towards dealing with with groups of enemies
+
+The Voidwalker is a pretty weak antagonist if they play like a dragon or other super aggressive antagonists, this makes the player think and take calculated tactical risks in order to kidnap crewmembers.
+
+The Voidwalker comes in around the same time as antagonists like ninja and dragon, (so around 30-40 minutes is when it can begin to spawn)
+
+## Playtesting
+
+We probably need to use some C# files for the kidnapping and curse features, so we need a branch for that.
+
+I think the biggest concern of mine is that the voidwalker would just kill people, but that can be solved mechanically (like a stasis mechanic when they crit someone)
+
+### Scope of the playtest
+
+For the playtest we would need
+
+- Working Voidwalker ghostrole
+- Kidnapping feature
+- Voided Trauma curse
+- Voidwalker Physiology and wall conversion ability.
