@@ -16,14 +16,18 @@ The Avali are available on many popular forks, including Starlight, RMC-14, and 
 
 Multiple times in the past, Avali have been proposed as a round-start species. However, in those proposals, the Avali were proposed to have over-powered traits and or include features that go against core design principles. For example, previously, Avali were proposed to have less maximum health than other species. This document's iteration of Avali aims to bring Avali upstream while steering clear of violating core design principles.
 
-The spriting of the species varies from fork to fork and they can vary somewhat drastically. Here are two similar examples from existing downstream forks.
+
+### Spriting
+
+
+The spriting of the species varies from fork to fork and they can vary somewhat drastically. Here are two similar examples from existing downstream forks, (please forgive me for the gifs being slightly out of sync, it upsets me greatly).
 
 <img width="359" height="361" alt="SL_Avali_Turnaround3" src="https://github.com/user-attachments/assets/3a7287a3-c856-4f61-b4cc-edb3035f0a46" /> 
 
 
 <img width="361" height="361" alt="DeltaV_Avali_Turnaround" src="https://github.com/user-attachments/assets/bbbecd3e-a11b-4d18-9e7a-5fd10480f4db" /> 
 
-The first example is spriting done on Starlight, using a more "digitigrade" style. On Starlight, hand-made spriting exists for most hardsuits in the game, excluding a few outliers. This also includes displacement mapping for clothing. The second image is spriting done on Delta-V, which uses a bipedal style. Unfortunately on most forks that use the bipedal version, they have zero displacement mapping or custom hardsuit sprites making clothing not fit them very well.
+The first example is spriting done on Starlight, using a more "digitigrade" style. On Starlight, hand-made spriting exists for most hardsuits in the game, excluding a few outliers. This also includes displacement mapping for clothing. The second image is spriting done on Delta-V, which uses a bipedal style. Unfortunately on most forks that use the bipedal version, they have zero displacement mapping or custom hardsuit sprites making clothing not fit them very well. A lacking element in most forks is the correct size of spriting. Most forks make their Avali "too big".
 
 ## Design Pillars
 
@@ -45,6 +49,16 @@ Avali should be instantly recognizable at a glance with their unique visuals and
 > Do: Give Avali a unique voice that players can identify without visuals.
 
 > Do not: Give Avali a generic silhouette that can be easily muddied by gear/clothing or mistaken for another species.
+```
+
+``` "Aesthetic/Theme"
+3. Aesthetic and Theme
+
+The Avali have a specific theme that should be loosely adhered to. In general, the Avali are smaller bird-like raptors that usually have higher pitched voices and colorful feathers. Their vocalizations and plumage are very similar to "singsongy" birds. Although many view Avali as "silly" due to their size and vocalization, they can be quite dangerous.
+
+> Do: Incorporate lighter sounding emotes and fluffy feathery designs for their markings.
+
+> Do not: Make Avali sound or look too grungy or similar to Vox.
 ```
 
 ## Game Mechanics & Features
