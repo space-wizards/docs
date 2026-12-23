@@ -6,9 +6,8 @@
 
 ## Overview
 
-Voidwalkers are a new midround antagonist that focus's on kidnapping and cursing members of the crew, they are extremely strong and versatile
-in space however they are very weak when on station. The Voidwalker can phase through non-shocked windows and has other tools to spy on the crew. Crewmembers they kidnapped turn into voidlike versions of themselves,
-this comes with heavy debuffs for them.
+Voidwalkers are a new midround antagonist that focus's on kidnapping and cursing members of the crew, they are extremely strong and versatile in space however they are very weak when on station.
+The Voidwalker can phase through non-shocked windows and has other tools to spy on the crew. Crewmembers they kidnapped turn into voidlike versions of themselves, this comes with heavy debuffs for them.
 
 ## Backround
 
@@ -31,7 +30,7 @@ voidwalker to take calculated tactical risks to kidnap targets.
 
 Using the voidwalkers abilities, it should be relatively easy to subdue and kidnap alone targets, and it should struggle against groups of foes, 
 
-It should largely have abilities that only target 1 person
+- It should largely have abilities that only target 1 person
 
 ### No killing
 
@@ -71,7 +70,7 @@ Effects:
 
 ### Loot
 
-Successfully killing the voidwalker will drop the **Cosmic Skull**, which upon a do-after will grant the user a more stable varient of the Voided trauma
+Successfully killing the voidwalker will drop the **Cosmic Skull**, which upon a do-after will grant the user a more stable varient of the Voided trauma.
 
 ### Stable voided
 The variant of Voided trauma given by gazing into the cosmic skull
@@ -83,11 +82,9 @@ The variant of Voided trauma given by gazing into the cosmic skull
 ## Game Design Rationale
 
 Adding a new midround antagonist focused on disrupting the crew rather then murderboning is very unique I think.
-The crew can have fun with the Voidwalker as they have to really think and work together to combat it, like shocking outside windows to prevent
-it's entry, or sticking together in groups to be able to fight the Voidwalker together.
+The crew can have fun with the Voidwalker as they have to really think and work together to combat it, like shocking outside windows to prevent it's entry, or sticking together in groups to be able to fight the Voidwalker together.
 
-And since the Voidwalker can actually harm the station in a pretty valuble way, rendering crewmates very weak, security actually has an incentive to hunt
-the Voidwalker down.
+And since the Voidwalker can actually harm the station in a pretty valuble way, rendering crewmates very weak, security actually has an incentive to hunt the Voidwalker down.
 
 I think all of the Voidwalkers abilities play into the "ambush predator" goal for the antagonist, as none of them are geared towards dealing with with groups of enemies
 
