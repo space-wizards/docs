@@ -1,8 +1,8 @@
 name: Test mdBook Build & Upload Artifact
 
 on:
-  # Run on only PR, no gh pages stuff
   pull_request:
+  push:
 
 jobs:
   # Build job
