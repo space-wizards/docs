@@ -12,7 +12,7 @@ Contributors interested in becoming a maintainer *must* submit an application on
 
 The Content Director *may* reject troll, spam, or poorly made applications. If the applicant disagrees with the dismissal of their application, they *may* appeal the decision through a staff complaint.
 
-Once an application is received, a linked maintainer internal topic on Discourse *must* be created within one week. The Content Director *should* create the topic, but *may* delegate this task to any qualified staff member. The person who creates the thread (the Thread Owner) *must* ensure the performance of this process related to application review, voting and communication prior to acceptance.
+Once an application is received, a linked maintainer internal topic on Discourse *must* be created expediently, which *should* be within one week. The Content Director *should* create the topic, but *may* delegate this task to any qualified staff member. The person who creates the thread (the Thread Owner) *must* ensure the performance of this process related to application review, voting and communication prior to acceptance.
 
 After the application review topic is created, its author *must* request the following role-specific feedback on the applicant:
 
