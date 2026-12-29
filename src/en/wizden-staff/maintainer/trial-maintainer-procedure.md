@@ -60,7 +60,7 @@ If a trial candidate is possibly a priority due to applying for an area in which
 
 If a vote fails, justification *must* be shared with the candidate on their application page, or via direct message if the reasoning is sensitive. This feedback *must* be provided in as positive a way as possible. They *may* reapply after six months, or after a shorter period if the Content Director determines that the deficiencies can be improved rapidly.
 
-If a vote passes, the candidate *must* be informed and added to the queue of trials.
+If a vote passes, the candidate *must* be informed that they are accepted, pending a mentor, and have been added to the queue of trials.
 
 The topic *must* then be archived and hidden to ensure any sensitive feedback is kept private.
 
