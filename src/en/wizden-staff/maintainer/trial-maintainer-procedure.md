@@ -25,7 +25,7 @@ After the application review topic is created, its author *must* request the fol
 3. If the applicant is already staff, a member of the SM team is DM’d
     1. Any SM actions that may be of relevance
 4. References listed in the application *must* be direct-messaged
-    1. Should leave their perspective on the applicant
+    1. Should provide their personal vouch (with any reservations) for the applicant
 
 The results of these checks *should* be added to the topic. After all relevant information is provided, the Thread Owner *must* create the poll for application evaluation. This poll *should* be announced explicitly in `#staff-announcements` with a maintainer ping.
 This poll *must* be:
@@ -79,7 +79,7 @@ Trial maintainers perform the function of full maintainers in respective area, w
 
 Upon onboarding a Trial Maintainer, a private mentoring thread under the `#maintainers` Discord channel *must* be created for the trial and their mentors. The primary mentor *must* link the trial to the maintainer procedures and ensure they are aware of them. This thread *should* be used to conduct reviews, answer questions privately, and provide guidance.
 
-As soon as possible, one or both mentors *must* hold a VC or real-time chat with the new trial to directly demonstrate the process of reviewing and merging a PR. This is also the correct time to go over the provided documentation and ensure the trial is familiar with where to look for information.
+As soon as possible, one or both mentors *must* hold a VC or real-time chat with the new trial to directly demonstrate the process of reviewing and merging a PR. This is also the correct time to go over the organization documentation and ensure the trial is familiar with where to look for information.
 
 At least once every week, the mentors *must* evaluate GitHub reviews made by a trial, providing both guidance on the quality of the review and merging the PR if applicable. This does not require the mentor to fully review the PR themselves. This evaluation is intended to check overall trial progress, highlight problems, and determine whether there are any issues with code comprehension or design knowledge. The primary mentor is expected to perform the bulk of the work, with the secondary briefly double-checking and agreeing. Mentors *must* settle disagreements in the mentors private thread - 'Mentors Even More Secret Room'.
 
