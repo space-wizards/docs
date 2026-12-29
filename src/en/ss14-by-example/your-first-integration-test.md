@@ -12,7 +12,7 @@ An example would be changing a Cargo order to cost less. If this change would en
 If you have an integration test that compares order costs to sell values, you'll be able to automatically catch if the change results in an infinite money loop!
 
 Integration tests are automatically run on all pull requests submitted to the SS14 repository, and all tests must pass for a PR to be mergeable.
-You can also run tests locally in your IDE (useful if you fail a specific test when submitting a PR). Most IDEs have a dedicated "Tests" view that allows you to select tests to run and view results: [JetBrains Rider](https://www.jetbrains.com/help/rider/Reference_Windows_Unit_Tests.html); [Visual Studio](https://learn.microsoft.com/en-us/visualstudio/test/run-unit-tests-with-test-explorer?view=visualstudio); [VSCode](https://code.visualstudio.com/docs/debugtest/testing). 
+You can also [run tests locally](../general-development/tips/debugging-tools.html#running-integration-tests).
 
 ### The structure of a test
 
