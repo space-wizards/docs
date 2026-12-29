@@ -1,18 +1,6 @@
 ﻿# 2026-12-27 Maintainer Meeting
 
-:::tip
-Did you know you can hover over a GitHub link to see its issue / pull request?
 
-:::
-
-
-:::tip
-`Slam`: Did you know that by the time this meeting is held, we will have a Content and Technical Director? Cool stuff!
-
-:::
-
-
-:::info
 ## Maintainers In Attendance
 
 * SlamBamActionman
@@ -24,7 +12,6 @@ Did you know you can hover over a GitHub link to see its issue / pull request?
 * ScarKy
 * Notafet
 
-:::
 
 # Topics
 
@@ -211,8 +198,6 @@ Low-pop Raptor on master could show design issues. Seems like retargetting would
 
 # Active Feedback Pop-ups
 
-\n
-
 * None
 
 # Release Blockers
@@ -221,7 +206,6 @@ Low-pop Raptor on master could show design issues. Seems like retargetting would
   * ~~Explosion light not disappearing~~ 
   * ~~Heavy lag on latest engine~~
 
-    \
 
 # I read through the PR list:
 
