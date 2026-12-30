@@ -61,7 +61,7 @@ The voidwalker has an attribute that gives it's material body special properties
 
 - Regeneration in space
 
-- Freely move through glass and grilles aslong as they are not shocked
+- Freely move through glass and grilles aslong as they are not shocked (can also drag people through windows)
 
 ### Special abilities
 
@@ -69,9 +69,13 @@ The voidwalker comes with a couple innate abilities to help them.
 
 - Unsettle: When a crewmember is in your line of sight, after a do-after they will be stuns and slows an opponent temporarily.
 - Cosmic Dash: Be able to dash quickly in space, useful for escapes 
-- Space Camouflage: Whenever you're in space, you're invisible and can move freely, if you are hit or hit something, you will be revealed for a bit
+- Space Camouflage: Whenever you're in space, you're slightly invisible and can move freely, if you are hit or hit something, you will be revealed for a bit
 - Wall conversion: This ability can be used on any non-reinforced wall, and will convert it into void windows which you can walk through, useful for getting into the inner parts of the station
 - As a space-borne creature, you have no use for speech. You may however communicate with your targets telepathically.
+
+### Kidnapping
+
+Voidwalkers can kidnap anyone who is crit and on a space tile (lattices count), it takes a doafter (preferably a bit long) and then they will be sent to a dark dimension for a short time.
 
 ### Voided trauma (curse)
 
