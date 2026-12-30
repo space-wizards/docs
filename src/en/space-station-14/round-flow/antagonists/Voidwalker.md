@@ -1,8 +1,8 @@
 # Voidwalker
 
-| Designers  | Implemented            | GitHub Links                                                 |
-|------------|------------------------|--------------------------------------------------------------|
-| Toast | No | TBD |
+| Designers  | Implemented            | GitHub Links                                                 | Implemenentors |
+|------------|------------------------|--------------------------------------------------------------|----------------|
+| Toast | No | TBD | TBD
 
 ## Overview
 
@@ -25,16 +25,33 @@ The voidwalker should thrive in space combat, they should naturally have an adva
 they should be able to be countered when faced with a security officer in the station, which encourages the player playing the 
 voidwalker to take calculated tactical risks to kidnap targets.
 
+Do's:
+
+- Give the voidwalker counterplayable strengths, for example, it can phase through windows but they crew can shock some windows to prevent it's entry
+
+Dont's
+- Give it an escape that works everywhere, that would remove the risk of a bad plan/assault
 
 ### Ambush predator
 
 Using the voidwalkers abilities, it should be relatively easy to subdue and kidnap alone targets, and it should struggle against groups of foes, 
 
+Do's
 - It should largely have abilities that only target 1 person
+- Reward patience and positioning
+
+Dont's
+- add crowd control to it's arsenal
 
 ### No killing
 
 The voidwalker shouldn't ever be killing people, they should only be focused on kidnapping and terrorizing the crew.
+
+Do's
+- Give it abilities to capture targets, not damage. stuns, slows, curses, and telepathy
+
+Dont's
+- Give it an ability that can be used for killing
 
 ## Game mechanics
 
@@ -64,9 +81,10 @@ Effects:
 
 - A single hit will force them to sleep for a period of time.
 - The target is pacified
-- Fragile, takes more damage
+- Fragile, takes a damage multiplier
 - The target has a unique accent that is hard to understand
-- The voided trauma can be cured by science
+- The target moves *extremely* slow in space
+- The voided trauma can be cured by science (doesn't *have* to be Science, but works for now; could also be Medical if it gets more complex gameplay)
 
 ### Loot
 
@@ -78,6 +96,10 @@ The variant of Voided trauma given by gazing into the cosmic skull
 - You are still fragile to damage
 - You gain barotrauma (pressure) immunity
 - You are able to pass through (Unshocked) windows
+
+### Aesthetics
+
+The voidwalker is supposed to look like a cool space ghost (see https://wiki.tgstation13.org/Voidwalker for reference), mainly use darkish colors and purple for abilities and outlines.
 
 ## Game Design Rationale
 
