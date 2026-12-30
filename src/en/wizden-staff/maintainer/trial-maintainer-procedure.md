@@ -49,7 +49,7 @@ TEMPLATE FOR VOTES (MAKE SURE TO PUT PROPER CLOSED DATE AND ENSURE VOTERS GROUP 
 [/poll]
 ```
 
-* If Neutral is above 50% of the total, the vote *must* be counted as failed.
+* Neutral votes are converted to the Decline count at a rate of 0.1 per Neutral.
 * If Decline exceeds 25% of the total, the vote *must* be counted as failed.
 
 Any maintainer voting to decline *must* leave a comment or DM to the Content Director explaining why. It does not need to be in-depth but will integrate into failure justification.
