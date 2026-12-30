@@ -157,6 +157,7 @@ Space Station 14
 	- [PR Guidelines](en/space-station-14/character-species/guidelines.md)
 		
 	- [Proposals]()
+		- [Kawalei](en/space-station-14/character-species/proposals/kawalei.md)
 		- [Vulpkanin](en/space-station-14/character-species/proposals/vulpkanin.md)
 
 - [Combat](en/space-station-14/combat.md)
