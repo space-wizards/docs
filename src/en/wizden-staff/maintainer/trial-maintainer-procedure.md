@@ -110,7 +110,6 @@ TEMPLATE FOR VOTES (MAKE SURE TO PUT PROPER CLOSED DATE AND ENSURE VOTERS GROUP 
 
 The vote *must* run for three days. Abstain votes have no effect.
 
-* If Abstain is above 50% of the total, the vote *must* be counted as failed.
 * If "Continue Mentoring" exceeds 25% of the total, the vote *must* be counted as failed.
 
 After graduation, the newly endorsed maintainer *should* revisit any PRs they reviewed prior to graduation and ensure that they stand behind their review and correct any deficiencies.
