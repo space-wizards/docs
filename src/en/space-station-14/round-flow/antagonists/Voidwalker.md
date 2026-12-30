@@ -1,27 +1,27 @@
 # Voidwalker
 
-| Designers  | Implemented            | GitHub Links                                                 | Implemenentors |
+| Designers  | Implemented            | GitHub Links                                                 | Implementors |
 |------------|------------------------|--------------------------------------------------------------|----------------|
 | Toast | No | TBD | TBD
 
 ## Overview
 
-Voidwalkers are a new midround antagonist that focus's on kidnapping and cursing members of the crew, they are extremely strong and versatile in space however they are very weak when on station.
+Voidwalkers are a new midround antagonist that focuses on kidnapping and cursing members of the crew, they are extremely strong and versatile in space however they are very weak when on station.
 The Voidwalker can phase through non-shocked windows and has other tools to spy on the crew. Crewmembers they kidnapped turn into voidlike versions of themselves, this comes with heavy debuffs for them.
 
-## Backround
+## Background
 
 A midround antagonist from TG station (and probably others, but this is the version im taking ideas from).
 
 Currently on upstream, space is never really "dangerous", unless you randomly find a space dragon or ninja, the most
-dangerous thing in space is meteors and space ticks, the voidwalker fixes that, it consistantly hunts the outermost parts of the station
+dangerous thing in space is meteors and space ticks, the voidwalker fixes that, it consistently hunts the outermost parts of the station
 hunting for crewmembers to kidnap.
 
 ## Design Pillars
 
 ### Strong but counterable
 
-The voidwalker should thrive in space combat, they should naturally have an advantage in space enviornments, however 
+The voidwalker should thrive in space combat, they should naturally have an advantage in space environments, however 
 they should be able to be countered when faced with a security officer in the station, which encourages the player playing the 
 voidwalker to take calculated tactical risks to kidnap targets.
 
@@ -92,7 +92,7 @@ Effects:
 
 ### Loot
 
-Successfully killing the voidwalker will drop the **Cosmic Skull**, which upon a do-after will grant the user a more stable varient of the Voided trauma.
+Successfully killing the voidwalker will drop the **Cosmic Skull**, which upon a do-after will grant the user a more stable variant of the Voided trauma.
 
 ### Stable voided
 The variant of Voided trauma given by gazing into the cosmic skull
@@ -107,12 +107,12 @@ The voidwalker is supposed to look like a cool space ghost (see https://wiki.tgs
 
 ## Game Design Rationale
 
-Adding a new midround antagonist focused on disrupting the crew rather then murderboning is very unique I think.
+Adding a new midround antagonist focused on disrupting the crew rather than murderboning is very unique I think.
 The crew can have fun with the Voidwalker as they have to really think and work together to combat it, like shocking outside windows to prevent it's entry, or sticking together in groups to be able to fight the Voidwalker together.
 
-And since the Voidwalker can actually harm the station in a pretty valuble way, rendering crewmates very weak, security actually has an incentive to hunt the Voidwalker down.
+And since the Voidwalker can actually harm the station in a pretty valuable way, rendering crewmates very weak, security actually has an incentive to hunt the Voidwalker down.
 
-I think all of the Voidwalkers abilities play into the "ambush predator" goal for the antagonist, as none of them are geared towards dealing with with groups of enemies
+I think all of the Voidwalkers abilities play into the "ambush predator" goal for the antagonist, as none of them are geared towards dealing with groups of enemies
 
 The Voidwalker is a pretty weak antagonist if they play like a dragon or other super aggressive antagonists, this makes the player think and take calculated tactical risks in order to kidnap crewmembers.
 
