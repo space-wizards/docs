@@ -98,15 +98,19 @@ humanoid-character-profile-summary = This is {$ent}. {SUBJECT($ent)} {CONJUGATE-
 
 ##### Function rundown
 
-The easiest to understand is `CAPITALIZE`, which just capitalizes the first letter of whatever is passed in. This is most often used to modify the results returned by other functions.
+The easiest to understand is `CAPITALIZE()`, which just capitalizes the first letter of whatever is passed in. This is most often used to modify the results returned by other functions.
+
+Similarly, `LOWER()` de-capitalizes all letters and `UPPER()` capitalizes all letters.
 
 The functions `GENDER()` and `PROPER()` return the grammatical gender (masculine, feminine, epicene, neuter) and the proper-ness of an entity respectively.
 
-Functions also exist for determining the definite and indefinite articles that an entity should have--These functions are `THE`, which returns 'the' if the entity is proper and nothing otherwise, and `INDEFINITE`, which return either 'a' or 'an' depending on some complex rules.
+Functions also exist for determining the definite and indefinite articles that an entity should have--These functions are `THE`, which returns 'the' if the entity is proper and nothing otherwise, `INDEFINITE`, which return either 'a' or 'an' depending on some complex rules, and `A` which combines both of the former into a function with a very specific usecase.
 
 ```
 hugging-success-generic = You hug {THE($target)}.
 hugging-success-generic-others = { CAPITALIZE(THE($user)) } hugs {THE($target)}.
+
+photograph-name-text = This is a photograph of { A($entity) }.
 ```
 
 Other functions exist for automatically determining various pronouns based on grammatical gender of the entity passed in--masculine, feminine, epicene (they), or neuter (it). These include:
