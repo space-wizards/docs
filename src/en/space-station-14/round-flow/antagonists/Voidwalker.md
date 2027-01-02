@@ -41,14 +41,14 @@ Do's
 - Reward patience and positioning
 
 Dont's
-- add crowd control to it's arsenal
+- Add crowd control to it's arsenal
 
 ### No killing
 
 The voidwalker shouldn't ever be killing people, they should only be focused on kidnapping and terrorizing the crew.
 
 Do's
-- Give it abilities to capture targets, not damage. stuns, slows, curses, and telepathy
+- Give it abilities to capture targets, not damage: stuns, slows, curses, and telepathy
 
 Dont's
 - Give it an ability that can be used for killing
@@ -75,8 +75,11 @@ The voidwalker comes with a couple innate abilities to help them.
 
 ### Kidnapping
 
-Voidwalkers can kidnap anyone who is crit and on a space tile (lattices count), it takes a doafter (preferably a bit long) and then they will be sent to a dark dimension for a short time.
+Voidwalkers can kidnap anyone who is crit and on a space tile (lattices count), it takes a doafter (preferably a bit long) and then they will be sent the void
 
+The void dimension is a small creepy enviornment that the person is sent to while they get the voided effect (The person is also rejuvinated when they are sent there)
+
+After being kidnapped, the person is then teleported back onto the station in a random spot (Non space tile)
 ### Voided trauma (curse)
 
 People who have been kidnapped by the voidwalker will get cursed by it, the curse is heavily detrimental. (A voidwalker cannot kidnap someone twice unless they get cured)
@@ -87,7 +90,7 @@ Effects:
 - The target is pacified
 - Fragile, takes a damage multiplier
 - The target has a unique accent that is hard to understand
-- The target moves *extremely* slow in space
+- The target gets *extremely* slow free space movement
 - The voided trauma can be cured by science (doesn't *have* to be Science, but works for now; could also be Medical if it gets more complex gameplay)
 
 ### Loot
